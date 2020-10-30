@@ -1,4 +1,4 @@
-Welcome to the ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game wiki!
+Welcome to the CENG407-408 2020-2021 Turn-Based RPG Mobile Strategy-Game Project wiki!
 
 ## Team Members:
 
