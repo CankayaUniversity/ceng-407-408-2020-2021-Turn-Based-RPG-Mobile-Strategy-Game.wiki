@@ -25,6 +25,7 @@ Unity 3D is accepted as one of the best game engines. The interface of the game 
 ## Artificial Intelligence and Game Development
 You can see that the non-player characters we have recently faced in the games at becoming highly intelligent with the artificial intelligence. The purpose of the video game developers of our time is not to create NPCs to beat the gamers. Their purpose is to give as much sense of enjoyment as possible to the gamers. We can see the implementations of this zombies in many survivals games modelling. One of the widely used algorithm in the coding of NPCs is A x (A-star).
 
+# Turn-Based Games
 ## How does it work?
 
 In a turn-based game, the flow of the game is divided into sections called turns, moves or games. Players in turn-based games have time to think before or during the game, which can lead to better choices. When each player's turn ends, this round ends and rights pass to other players. Each player tries to win by completing the game within the specified rules.
@@ -35,3 +36,5 @@ We started playing strategy games long before we had computers. In human history
 * UniWar
 * Clash of Clans (Real Time Online Turn-Based Strategy Game)
 * The Battle of Polytopia
+
+## Conclusion
