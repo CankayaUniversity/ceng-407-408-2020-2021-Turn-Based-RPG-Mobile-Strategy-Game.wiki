@@ -9,6 +9,6 @@ In a turn-based game, the flow of the game is divided into sections called turns
 ## Popular Turn-Based Strategy Games for Android Platform
 We started playing strategy games long before we had computers. In human history, turn-based strategy is one of the oldest game types. The introduction of Android has changed the entire scenario of strategy games, but these turn-based strategy games for Android require careful planning and patience. Generally, turn-based strategy games are much longer. The basic purpose of the game is to let the player feel the real power when completing the goal. In these types of games, players tend to focus more on grand strategies. The turn-based strategy game has a rich story and the game speed is faster.
 
-•	UniWar
-•	Clash of Clans (Real Time Online Turn-Based Strategy Game)
-•	The Battle of Polytopia
+* UniWar
+* Clash of Clans (Real Time Online Turn-Based Strategy Game)
+* The Battle of Polytopia
