@@ -22,12 +22,12 @@ For a game developer this part is the most crucial decision. Game engine selecti
 ## Why Unity 3D?
 Unity 3D is accepted as one of the best game engines. The interface of the game engine includes more means and specifications compared to others. Unity game engine supports the Web player and Google native platforms alongside PC, MAC, Linux, Android, iOS, Windows phone, Xbox. The most important reason we have selected Unity is that it provides many components as advanced shader software, physical engine, animation engine, occlusion culling freely.
 
-# Turn-Based Games
-## How does it work?
+## Turn-Based Games
+### How does it work?
 
 In a turn-based game, the flow of the game is divided into sections called turns, moves or games. Players in turn-based games have time to think before or during the game, which can lead to better choices. When each player's turn ends, this round ends and rights pass to other players. Each player tries to win by completing the game within the specified rules.
 
-## Popular Turn-Based Strategy Games for Android Platform
+### Popular Turn-Based Strategy Games for Android Platform
 We started playing strategy games long before we had computers. In human history, turn-based strategy is one of the oldest game types. The introduction of Android has changed the entire scenario of strategy games, but these turn-based strategy games for Android require careful planning and patience. Generally, turn-based strategy games are much longer. The basic purpose of the game is to let the player feel the real power when completing the goal. In these types of games, players tend to focus more on grand strategies. The turn-based strategy game has a rich story and the game speed is faster.
 
 * UniWar
