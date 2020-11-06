@@ -1,10 +1,14 @@
-#  A LITERATURE REVIEW OF THE CROSS PLATFORM AND MULTIPLAYER GAMES
+## What is Turn-Based Games?
 
-## ABSTRACT
+The turn-based strategy game is a strategy game that players play in turn (usually a type of war game, especially a strategic level war game). Before computer games came out, people were able to play turn-based games such as chess and checkers on board. This trend continued with games such as battleship and monopoly after computer games came out, and these games are now being played on computers. This is different from real-time strategy in which all players play at the same time, just like chess, players can think for a certain amount of time before making their moves. While turn-based games prefer more strategic and transparent play, it can be a bit boring for players who are used to action-oriented games. The moves made in turn-based games can cause trade-offs and thus the game can go to different stages.
 
-Today, the video game industry has become one of the biggest sources of entertainment for people. The gaming industry has surpassed many industries and has generated $ 150 billion in revenue in 2020. This means a significant increase of 9.3% according to 2019 data. [1] Many game development companies want to keep their income level at the highest level by releasing their games with cross-platform and online features. Today, hundreds of games provide cross-platform support. [2] 56% of the players prefer to play games online. And they spend an average of 7 hours playing with others online – an hour more than playing in person. [3] In this review aims to inform multiplayer racing games, artificial intelligence in games, game engines and cross platform games.
+## How does it work?
 
-## Keywords:
+In a turn-based game, the flow of the game is divided into sections called turns, moves or games. Players in turn-based games have time to think before or during the game, which can lead to better choices. When each player's turn ends, this round ends and rights pass to other players. Each player tries to win by completing the game within the specified rules.
 
+## Popular Turn-Based Strategy Games for Android Platform
+We started playing strategy games long before we had computers. In human history, turn-based strategy is one of the oldest game types. The introduction of Android has changed the entire scenario of strategy games, but these turn-based strategy games for Android require careful planning and patience. Generally, turn-based strategy games are much longer. The basic purpose of the game is to let the player feel the real power when completing the goal. In these types of games, players tend to focus more on grand strategies. The turn-based strategy game has a rich story and the game speed is faster.
 
-Computer and Mobile games,Car Racing Games,Cross Platform Games,Online Games,Multiplayer and Singleplayer Games,Game Engines,Artificial Intelligence,Networking
+•	UniWar
+•	Clash of Clans (Real Time Online Turn-Based Strategy Game)
+•	The Battle of Polytopia
