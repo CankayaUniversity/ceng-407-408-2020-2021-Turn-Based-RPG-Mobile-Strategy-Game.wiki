@@ -22,9 +22,6 @@ For a game developer this part is the most crucial decision. Game engine selecti
 ## Why Unity 3D?
 Unity 3D is accepted as one of the best game engines. The interface of the game engine includes more means and specifications compared to others. Unity game engine supports the Web player and Google native platforms alongside PC, MAC, Linux, Android, iOS, Windows phone, Xbox. The most important reason we have selected Unity is that it provides many components as advanced shader software, physical engine, animation engine, occlusion culling freely.
 
-## Artificial Intelligence and Game Development
-You can see that the non-player characters we have recently faced in the games at becoming highly intelligent with the artificial intelligence. The purpose of the video game developers of our time is not to create NPCs to beat the gamers. Their purpose is to give as much sense of enjoyment as possible to the gamers. We can see the implementations of this zombies in many survivals games modelling. One of the widely used algorithm in the coding of NPCs is A x (A-star).
-
 # Turn-Based Games
 ## How does it work?
 
