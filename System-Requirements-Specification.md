@@ -25,6 +25,66 @@
 &emsp;3.2.2 Performance  
 &emsp;3.2.3 Usability  
 &emsp;3.2.4 Safety Requirements
+## 1.Introduction  
+The subsequent subdivisions are a conspectus of the overall Software Requirements Specification (SRS) document. The subsequent subdivisions are a conspectus of the overall Software Requirements Specification (SRS) document.
+### 1.1 Purpose  
+This document contains a software requirement specification for the Turn-Based RPG Mobile Strategy Game project which will be run on Android, iOS. The master aim of this testimonial is to grant elaborated knowledge regarding the functionalities, limitations, and software requirements of the project. The goal of this document is defining the game project what is named -GAME NAME-. The leading objective of the project is to develop a superior standard Turn-Based RPG Strategy game, which available on Android, iOS platforms. The game has one multiplayer mode.
+### 1.2 Scope of Project
+-GAME NAME- is a turn-based RPG mobile strategy game available on Android and iOS platforms. The scope of this project is to create a high-quality game that consists of multiplayer game modes, which are controlled on a touchscreen. -GAME NAME- includes many features where the objectives of gameplay include characters armed with primitive weapons such as swords, maces, arrows, horsemen, and other weapons, trying to beat characters controlled by opposing players. There are plenty of kinds of layouts in this game in which every layout has its own diversity of hassle, and game themes such as sunlit, snowy, and rainy, etc. Players are trying to beat rivals by handling the in-game characters while clashing. There are withal numerous obstructions in the dissimilar layouts, each layout has its own and specialized hurdle such as rocks (for hiding) and swamps (if the character sink into it will die) be possible has in jungle-themed layout. Since the number of rounds enhancement playing time and event, the player with which lose all characters loses the game. The rivaleries intend to connect to the same layout and play at the in-rem time and server so that they complete each other.
+### 1.3 Definitions, Acronyms and Abbreviations
+<table role="table">
+<thead>
+<tr>
+<th>Term</th>
+<th>Definition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SRS</td>
+<td>Software Requirements Specification</td>
+</tr>
+<tr>
+<td>Player / User</td>
+<td>The person who plays the game.</td>
+</tr>
+<tr>
+<td>Unity 3D</td>
+<td>A cross-platform game engine developed by Unity Technologies.</td>
+</tr>
+<tr>
+<td>Multiplayer</td>
+<td>More than one person can play in the same game environment at the same time</td>
+</tr>
+<tr>
+<td>Game Engine</td>
+<td>Software framework designed for the development of video games.</td>
+</tr>
+<tr>
+<td>iOS</td>
+<td>iPhone Operating System which is used by Apple’s phones</td>
+</tr>
+<tr>
+<td>Android</td>
+<td>The operating system developed by Google is used by Samsung, Huawei, Xiaomi, etc. phone brands</td>
+</tr>
+</tbody>
+</table>
 
+### 1.4 Overview
+This document has 3 main parts. The first portion, “Introduction” usually clarifies the primary aim, content, and definitions, Acronyms, and Abbreviations of this project. The second portion, “Overall Description” demonstrates the tract surrounding and all-duty requirements on together use case diagrams. The third portion, “Specification of Requirements” has an overelaborate clarification of necessities, nonfunctional necessities with use cases and interfaces.
+## 2. Overall Description
+### 2.1 Product Perspective
+-GAME NAME- is a smartphone that will be made in Unity Game Engine. The has an only a multiplayer mode. When the player launches the game, the main menu will be displayed. Players can select multiplayer, options, and exit. When the player selects multiplayer mode, it starts the game’s matching engine until the player matches with another player. After that, players will see the choosing character classes menu. Each player can choose only 4-character classes out of 8 main character classes. Each character class has different characteristics, characters are determined to complement each other, and players try to beat each other. The aim of the multiplayer mode is to win the game by determining a better strategy than the opponent.
+### 2.2 Memory Constraints
+Because of the Unity Game Engine, a lot of data will be used. The mobile devices should give at least 250 MB internal storage and 2 GB RAM.
+### 2.3 Operations
+Players will see some operations like tutorial, multiplayer, and countdown.
 
+Tutorial: Most of the turn-based RPG games start with game tutorials. Game tutorial exercises can be a critical part of the game in sight, however again and again they become prominent for experienced players or overpowering for new players. We will provide players with information as they needed. We will design an interactive tutorial for the game.
+
+Multiplayer mode: The type of game in which players interact with each other and play together and try to destroy each other.
+
+Countdown: The competition of player against both player and time forces player even more and leads the player to different strategies. This can improve the player mindset.
+### 2.4 Product Functions
 
