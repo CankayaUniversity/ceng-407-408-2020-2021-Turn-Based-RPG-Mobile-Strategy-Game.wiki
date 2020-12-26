@@ -91,8 +91,8 @@ Play Multiplayer: In the multiplayer mode, players set critical strategies for e
 Tutorial: Explains how the game is played.  
 Select Character Classes: Players create their strategies by choosing from different characters.  
 Sound On/Off: Game sounds can be turned off and on.  
-Credits: Every role in the production of the game.  
-Exit: Player can quit the game.
+Credits: Every role in the production of the game.    
+Exit: Player can quit the game.  
 ### 2.5 User Characteristics
 ### 2.6 Constraints  
 We are planning to get going our product on mobile devices compatible with Android and iOS. We aim to support Android 5.0+ and at least iOS 9. Multiplayer way works on the internet over cellular or Wi-Fi connection.
