@@ -86,5 +86,46 @@ Tutorial: Most of the turn-based RPG games start with game tutorials. Game tutor
 Multiplayer mode: The type of game in which players interact with each other and play together and try to destroy each other.
 
 Countdown: The competition of player against both player and time forces player even more and leads the player to different strategies. This can improve the player mindset.
-### 2.4 Product Functions
-
+### 2.4 Product Functions  
+Play Multiplayer: In the multiplayer mode, players set critical strategies for each other.  
+Tutorial: Explains how the game is played.  
+Select Character Classes: Players create their strategies by choosing from different characters.  
+Sound On/Off: Game sounds can be turned off and on.  
+Credits: Every role in the production of the game.  
+Exit: Player can quit the game.
+### 2.5 User Characteristics
+### 2.6 Constraints  
+We are planning to get going our product on mobile devices compatible with Android and iOS. We aim to support Android 5.0+ and at least iOS 9. Multiplayer way works on the internet over cellular or Wi-Fi connection.
+### 2.7 Assumptions and Dependencies  
+The Unity game engine intends to be our platform because this is where we make the game and transfer it to mobile devices.
+## Specific Requirements
+### 3.1 External Interface Requirements
+#### 3.1.1 User Interfaces  
+The game has a GUI it can be run on iOS and Android devices.  
+#### 3.1.2 Hardware Interfaces  
+The game want, iOS, and Android phone or iPadOS and Android tablet for running the game. The constituents inscribed in this project will be used.  
+* iOS Phones or iPadOS iPads
+* Android Phones or Androids Tablets
+#### 3.1.3 Software Interfaces  
+Onwards this game is developed for mobile devices, the devices should run on iOS, iPadOS, and Android are the most important requirements. Unity is used for building the user interface and staging in-game vitalizations. -GAME NAME- will use the Unity game engine for controlling object impacting and mutual effects.
+#### 3.1.4 Communication Interfaces   
+Playing the game on iOS, iPadOs, and Android needs an internet connection wireless or cellular to provide a linkage among devices.
+#### 3.1.5 Performance Requirements  
+The frame rate of the game must be 60 per second at least. We anticipate ping inasmuch as the game will be multiplayer but if the players choose the server which is near them the ping will not increase. If the user playing on a phones or tablets user should have at least iOS 9, iPadOS 9, Android 5, and 64-bits architecture processor.
+### 3.2 Software System Attributes
+#### 3.2.1 Portability
+* The game will be contrived in a genre to running on iOS, iPadOS, and Android operating system, The current OS must be 9 at least for the Apple environments for Android must be 5 at least.
+* They will be developed in 64-bit CPU architecture.
+* The many devices on the market can run the game.
+#### 3.2.2 Performance
+* The game should give the frame rate at least 60 frames per second.
+* Objects must be rendered during they get into the sight of players.
+* The specific animations of layouts should be played when the player sees the object.
+* The quality of detail of objects must be changed with respect to the distance between the object and the participant, and the mobile device's hardware.
+#### 3.2.3 Usability
+* The game should be playable for every person who able to use mobile devices.
+* The game must have good quality, aesthetic design to compete with its opponents, and plenty of characters.
+* The application must be easy to install, play.
+* While the player in the pause menu, the game must give appropriate audio and visual feedback.
+#### 3.2.4 Safety Requirements  
+The user should be mindful with the cinematics and light effects these may cause the photosynthetic epilepsy. Phone screens close the user, it may cause eye damage if used long.
