@@ -28,7 +28,7 @@
 &emsp;&emsp;2.3.1.4 Communication Interfaces  
 &emsp;&emsp;2.3.1.5 Performance Reqiurements  
 &emsp;2.3.2 Software System Attributes  
-&emsp;&emsp;2.3.2.1 Portability
+&emsp;&emsp;2.3.2.1 Portability  
 &emsp;&emsp;2.3.2.2 Performance  
 &emsp;&emsp;2.3.2.3 Usability  
 &emsp;&emsp;2.3.2.4 Safety Requirements  
