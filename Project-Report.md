@@ -52,4 +52,5 @@
 &emsp;3.4.3 Data Source  
 &emsp;3.4.4 User  
 3.5 Environment  
-## 1.1 Introduction
+## 1.1 Introduction  
+The turn-based strategy game is a strategy game that players play in turn (usually a sort of war game, especially a strategic-level war game). Before computer games came out, people were able to play turn-based games such as chess and checkers on board. This trend continued with games such as battleship and monopoly after computer games came out, and these games are now being played on computers. This is different from real-time strategy in which all players play at the same time, just like chess, players can think for a certain amount of time before making their moves. While turn-based games prefer more strategic and transparent play, it can be a bit boring for players who are used to action-oriented games. The moves made in turn-based games can cause trade-offs and thus the game can go to different stages.
