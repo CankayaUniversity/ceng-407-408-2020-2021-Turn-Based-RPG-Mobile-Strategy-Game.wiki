@@ -82,7 +82,8 @@ We started playing strategy games long before we had computers. In human history
 
 ## Conclusion
 The game engines contain the necessary materials for game developers. Game engines are the skeleton of the game. The software you need is supported by game engines. This software connects to scenes, color, sound, physics, and animation. Today's modern game engines provide realistic graphics. Game engine selection can push the quality of the game forward or backward in any aspect. All known game engines have their own methods and features. We will design and develop the game via Unity.  
-## 2. Introduction  
+## 2. SRS  
+## 2.1 Introduction  
 The subsequent subdivisions are a conspectus of the overall Software Requirements Specification (SRS) document. The subsequent subdivisions are a conspectus of the overall Software Requirements Specification (SRS) document.
 ### 2.1.1 Purpose  
 This document contains a software requirement specification for the Turn-Based RPG Mobile Strategy Game project which will be run on Android, iOS. The master aim of this testimonial is to grant elaborated knowledge regarding the functionalities, limitations, and software requirements of the project. The goal of this document is defining the game project what is named -GAME NAME-. The leading objective of the project is to develop a superior standard Turn-Based RPG Strategy game, which available on Android, iOS platforms. The game has one multiplayer mode.
