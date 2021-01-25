@@ -1,1 +1,1 @@
-## [Click here to reach to our presentation!](https://drive.google.com/file/d/1Q0jel1YJCboOOwe7Qj9y19JjMUT74JUd/view?usp=sharing)
+## [Click here to reach our presentation!](https://drive.google.com/file/d/1Q0jel1YJCboOOwe7Qj9y19JjMUT74JUd/view?usp=sharing)
