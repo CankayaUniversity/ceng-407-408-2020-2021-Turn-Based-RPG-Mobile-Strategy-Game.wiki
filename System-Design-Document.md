@@ -23,9 +23,9 @@
 ## 1.Introduction
 The Software Design Document contains instructions about how the software should be bodied. elaborations of the system contain some graphical demonstrations like class diagrams, use case models, etc. This document aims to conduct a scheme that can be with ease understood by any relevant user heading this paper.
 ### 1.1 Scope  
-Sketched on the areas of map and objects in it, -GAME NAME- aims to develop a computer game by Unity and Blender for graphics. We will use Photon Network for Server to do this. In the Software Design Document, all constituents and planning of the system are clarified for each model. This documentation can be used as a guide for implementation.
+Sketched on the areas of map and objects in it,Clash of Honor aims to develop a computer game by Unity and Mixamo for graphics.In the Software Design Document, all constituents and planning of the system are clarified for each model. This documentation can be used as a guide for implementation.
 ### 1.2 Purpose  
-The theme of -GAME NAME- provides experience based on RPG games and some types of a turn-based game. The goal of this document is leading to users throughout the development phase of the -GAME NAME- the other objective is to identify the software system designed to fulfill the requirements of the Software Requirements Specifications document.
+The theme of Clash of Honor provides experience based on RPG games and some types of a turn-based game. The goal of this document is leading to users throughout the development phase of the Clash of Honor the other objective is to identify the software system designed to fulfill the requirements of the Software Requirements Specifications document.
 ### 1.3 Definitions, Acronyms and Abbreviations
 <table role="table">
 <thead>
@@ -48,8 +48,8 @@ The theme of -GAME NAME- provides experience based on RPG games and some types o
 <td>A cross-platform game engine developed by Unity Technologies.</td>
 </tr>
 <tr>
-<td>Multiplayer</td>
-<td>More than one person can play in the same game environment at the same time</td>
+<td>Single Player</td>
+<td>One person can play in the  game environment</td>
 </tr>
 <tr>
 <td>Game Engine</td>
@@ -76,24 +76,22 @@ In our game project, we decided to use SCRUM to build a successful project plan.
 ### 2.2 Used Tools  
 Our game will be developed with Unity. Our game will be released on Android, iOS, and iPadOS platforms. We will develop our game mostly with C# programming language.
 ### 2.3 Architecture Design of Simulation
-Players will see “Multiplayer”, “Options”, “Credits”, “Tutorial”, “Scoreboard” operations in the game.
+Players will see “Single player”, “Options”, “Credits”, “Tutorial”, “Scoreboard” operations in the game.
 ### 2.3.1 Class Diagram
 ### 2.3.2 Activity Diagram
-Figure 2 shows how we created the game scenario as an activity diagram. The player enters the game, sees the character class selection screen. If the player tries to move to the next stage without selecting character classes, he sees the character class selection screen again. After the player has chosen the character classes, they must select the map. If the map selection of both players is the same, the game starts. If players’ map selections are different, the game randomly selects a map.
+Figure 2 shows how we created the game scenario as an activity diagram. The player enters the game, sees the character class selection screen. If the player tries to move to the next stage without selecting character classes, he sees the character class selection screen again. After the player has chosen the character classes, they must select the map.Then game starts.
 ### 2.3.3 Play Menu  
 **Summary:** This game system is used by players. The players can select character classes and the map.  
 **Actor:** Player  
 **Precondition:** Player must launch the game  
   
 BASIC SEQUENCE:  
-1. The player clicks on the “Multiplayer Mode” button.
-2. The game matches the players.
-3. The player can choose character classes.
-4. The player can choose the map.
-5. The player can return to the game’s main menu before clicks the “Ready” button.
-6. The game begins if players choose the same map. If players don’t choose the same map, the game chooses a random map and the game begins.  
+1. The player clicks on the “Single player Mode” button.
+2. The player can choose character classes.
+3. The player can choose the map.
+4. The player can return to the game’s main menu before clicks the “Ready” button.  
 **Exception:**  
--Multiplayer game mode because of internet connection or other hardware problems.  
+
 **Post Conditions:** None  
 **Priority:** High
 ### 2.3.4 Options Menu  
@@ -110,11 +108,11 @@ BASIC SEQUENCE:
 **Priority:** Medium
 ## Use Case Realizations  
 ### 3.1 Brief Description of Figure  
-The figure shows the X game with its information. The system we designed is shown in the diagram above. The system consists of 3 main topics and their sub-topics.
+The figure shows the Clash of Honor with its information. The system we designed is shown in the diagram above. The system consists of 3 main topics and their sub-topics.
 #### 3.1.1 Graphical User Interface (GUI)  
-GUI module shows the common design of the system. It controls and manages the interaction of users. Main Menu is only one sub-module of the system. Main Menu has five submodules. These are iPlay multiplayer, options, iQuit, Tutorial, and Credits. iPlay multiplayer model has an elections module. That has some submodules. These are Select Map, Select Characters. Finally, the Main Menu guides the user in the system.
+GUI module shows the common design of the system. It controls and manages the interaction of users. Main Menu is only one sub-module of the system. Main Menu has five submodules. These are iPlay single player, options, iQuit, Tutorial, and Credits. iPlay single player model has an elections module. That has some submodules. These are Select Map, Select Characters. Finally, the Main Menu guides the user in the system.
 #### 3.1.2 Data Source   
-The data source module includes the data that the system receives from servers to use in the system. This has X Game Data.
+The data source module includes the data that the system receives from servers to use in the system. This has Clash of Honor Data.
 #### 3.1.3 User  
 The user module is listed according to what the user can do. Users could get information regarding the game and the system.
 ## 4 Environment  
