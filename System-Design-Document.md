@@ -78,7 +78,7 @@ Our game will be developed with Unity. Our game will be released on Android, iOS
 ### 2.3 Architecture Design of Simulation
 Players will see “Single player”, “Options”, “Credits”, “Tutorial”, “Scoreboard” operations in the game.
 ### 2.3.1 Class Diagram
-(https://drive.google.com/file/d/1dJygBVYVzO-RIVM7YPgWxSbQnN3EZKhY/view?usp=sharing)
+![](https://drive.google.com/file/d/1dJygBVYVzO-RIVM7YPgWxSbQnN3EZKhY/view?usp=sharing)
 ### 2.3.2 Activity Diagram
 Figure 2 shows how we created the game scenario as an activity diagram. The player enters the game, sees the character class selection screen. If the player tries to move to the next stage without selecting character classes, he sees the character class selection screen again. After the player has chosen the character classes, they must select the map.Then game starts.
 ### 2.3.3 Play Menu  
