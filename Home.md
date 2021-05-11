@@ -10,5 +10,5 @@ Dr. Hüseyin TEMUÇİN
 * Bülent Yetkin TÜMEN - 201611057
 * Tolga GENÇ - 201711028
 
-!https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/Poster_ClashOfHonor.jpg?raw=true!
+![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/Poster_ClashOfHonor.jpg)
 
