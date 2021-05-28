@@ -18,7 +18,7 @@
 8. Test Design Specifications  
 8.1 Graphical User Interface (GUI)  
 &emsp;8.1.1 Subfeatures To Be Tested for User   
-<h4> 8.1.1.1 Play Single</h4>
+&nbsp;8.1.1.1 Play Single
 &emsp;8.1.2 Subfeatures Not To Be Tested   
 &emsp;8.1.3 Approach   
 &emsp;8.1.4 Item Pass/Fail Criteria   
