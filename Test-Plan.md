@@ -59,7 +59,7 @@
 ## 1. Test Plan Identifier
 Ceng408.TP.2021
 ## 2. Introduction
-## 2.1
+### 2.1
 <table role="table">
 <thead>
 <tr>
@@ -76,9 +76,9 @@ Ceng408.TP.2021
 </tr>
 </tbody>
 </table>
-## 2.2
+### 2.2
 Users of Clash of Honor indicated in SRS document will test the game. Buttons,characters and game system features will be tested.
-## 2.3 Scope
+### 2.3 Scope
 Test plan, test cases and test design features will be reached in that document.
 ### 2.4 Definitions, Acronyms and Abbreviations
 <table role="table">
@@ -172,15 +172,16 @@ Requirements for the test environment:
 </table>
 ## 8. Test Design Specifitaions
 The Test Design Specification will be written for the following top-level functionality.
-&nbsp; 8.1.1 Graphical User Face (GUI)
-&emsp; 8.1.1.1 User can select Play Single Player mode by clicking the Single Player button.
-&emsp; 8.1.1.2 <br>
-&emsp; 8.1.1.3 <br>
-&emsp; 8.1.1.4 <br>
-&emsp; 8.1.1.5 <br>
-&emsp; 8.1.1.6 <br>
-&emsp; 8.1.1.8 <br>
-&emsp; 8.1.1.9 <br>
-&emsp; 8.1.1.10 <br>
-&emsp; 8.1.1.11 <br>
-&emsp; 8.1.1.12 <br>
+### 8.1 Subfeatures to be tested for User
+#### 8.1.1 Graphical User Face (GUI)
+##### 8.1.1.1 User can select Play Single Player mode by clicking the Single Player button.
+##### 8.1.1.2
+##### 8.1.1.3
+##### 8.1.1.4
+##### 8.1.1.5
+##### 8.1.1.6
+##### 8.1.1.8
+##### 8.1.1.9
+##### 8.1.1.10
+##### 8.1.1.11
+##### 8.1.1.12
