@@ -334,3 +334,16 @@ Dependency	:        The similation is executed.<br>
 Setup           :       The similation need install.<br>
 Procedure	:       [A01] 	Select “Player Single Player” button from main menu. [V01]  “Select Character Classes” will be displayed<br>
 Cleanup	        :       Exit.
+
+### 10.2 GUI.SCC_BTN
+TC ID	:	GUI.SCC_BTN<br>
+Purpose	:	Select “Select Character Class” button.<br>
+Requirements	:	1.1.1<br>
+Priority	:	High<br>
+Category	:	Acceptance<br>
+Est. Time Needed	:	1 minutes<br>
+Dependency	:	The similation is executed.<br>
+Setup	:	The similation need install.<br>
+Procedure	:	[A01] 	Select “Player Single Player” button from main menu. [A02] Select “Select Character” button. [V01]  Characters will be displayed. [V02]  “Select Map” will be displayed.<br>
+Cleanup	:	Exit.
+
