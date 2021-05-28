@@ -152,11 +152,11 @@ Requirements for the test environment:
 <tbody>
 <tr>
 <td>Generate Test Plan</td>
-<td>120 Minutes</td>
+<td>30 Minutes</td>
 </tr>
 <tr>
 <td>Perform The Test</td>
-<td>30 Minutes</td>
+<td>120 Minutes</td>
 </tr>
 <tr>
 <td>Test Report</td>
@@ -177,13 +177,164 @@ The Test Design Specification will be written for the following top-level functi
 ### 8.1 Subfeatures to be tested for User
 #### 8.1.1 Graphical User Face (GUI)
 ##### 8.1.1.1 User can select Play Single Player mode by clicking the Single Player button.
-##### 8.1.1.2
-##### 8.1.1.3
-##### 8.1.1.4
-##### 8.1.1.5
-##### 8.1.1.6
-##### 8.1.1.8
-##### 8.1.1.9
-##### 8.1.1.10
-##### 8.1.1.11
-##### 8.1.1.12
+##### 8.1.1.2 Player selects Select Character button to creates strategies by choosing from different characters.
+##### 8.1.1.3 Player can select the Game map by clickling Select Map button.
+##### 8.1.1.4 Users can enter ready button to start the game.
+##### 8.1.1.5 Player selects the Tutorial button and learns about the gameplay.
+##### 8.1.1.6 Player can close the game with clicking Return to Exit button.
+##### 8.1.1.7 Player can pause the game with clicking Pause button.
+##### 8.1.1.8 Player can continue game with selecting the Continue button.
+##### 8.1.1.9 Player selects the Sound On/Off button and turns the music off and on.
+##### 8.1.1.10 Player will see every role in the production of the game.
+##### 8.1.1.11 The player can take a break during the match. Then continue or exit the game. Also, the player can change sound settings.
+##### 8.1.1.12 Player can see scores in Scoreboard operation.
+#### 8.1.2 Subfeatures Not To Be Tested
+All the subfeatures is to be tested.
+#### 8.1.3 Approach
+This title has no subfeatures.
+#### 8.1.4 Item Pass/Fail Criteria
+There is no subfeatures to be tested for Item Pass/Fail Criteria.
+#### 8.1.5 Test Cases
+<table role="testCases_table">
+<thead>
+<tr>
+<th>TC Case ID</th>
+<th>Requirements</th>
+<th>Priority</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GUI.SP_BTN</td>
+<td>1.1.1</td>
+<td>High</td>
+<td>Select “Single Player” button.After clicking,”Select Class Button” will be displayed.</td>
+</tr>
+<tr>
+<td>GUI.SCC_BTN</td>
+<td>1.1.1</td>
+<td>High</td>
+<td>Select “Character Classes” button between different character classes.After clicking,”Select Map” button will be displayed.</td>
+</tr>
+<tr>
+<td>GUI.SLMAP_BTN</td>
+<td>1.1.1</td>
+<td>High</td>
+<td>Select “Select Map” button.After select map,you will be ready for playing game.</td>
+</tr>
+<tr>
+<td>GUI.RDY_BTN</td>
+<td>1.1.1</td>
+<td>High</td>
+<td>Select “Ready” button to start the game.</td>
+</tr>
+<tr>
+<td>GUI.TUT_BTN</td>
+<td>1.1.1</td>
+<td>High</td>
+<td>Select “Tutorial” button.After selecting gameplay tips will be displayed.</td>
+</tr>
+<tr>
+<td>GUI.EXT_BTN</td>
+<td>1.1.1</td>
+<td>High</td>
+<td>Select “Exit” button.After selecting,the game is closed.</td>
+</tr>
+<tr>
+<td>GUI.P_BTN</td>
+<td>1.1.1</td>
+<td>High</td>
+<td>Select “Pause” button.After selecting,the game is paused.</td>
+</tr>
+<tr>
+<td>GUI.CNT_BTN</td>
+<td>1.1.1</td>
+<td>High</td>
+<td>Select “Continue” button if game is paused,then you can continue to play the game.</td>
+</tr>
+<tr>
+<td>GUI.MOF_BTN</td>
+<td>1.1.1</td>
+<td>High</td>
+<td>Select “Sound ON/OFF” button to open/close the sound.This is reachable in from game screen and menu screen.</td>
+</tr>
+<tr>
+<td>GUI.CR_BTN</td>
+<td>1.1.1</td>
+<td>High</td>
+<td>Select “Credit” button to see roles in production of the game.</td>
+</tr>
+<tr>
+<td>GUI.OPT_BTN</td>
+<td>1.1.1</td>
+<td>High</td>
+<td>Select “Options” button to take a break during the match.You will also continue the game.</td>
+</tr>
+<tr>
+<td>GUI.SB_BTN</td>
+<td>1.1.1</td>
+<td>High</td>
+<td>Select “Scoreboard” button to see every scores you have.</td>
+</tr>
+</tbody>
+</table>
+
+#### 9.1.6 Single Player
+##### 9.1.6.1 Subfeatures to be tested
+###### 9.1.6.1.1 Explore Map (SP.EXM)
+###### 9.1.6.1.2 Test Cases
+<table role="single_table">
+<thead>
+<tr>
+<th>TC Case ID</th>
+<th>Requirements</th>
+<th>Priority</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SPM.EXM.01</td>
+<td>1.1.1</td>
+<td>High</td>
+<td>Click onto an enemy for looking enemy's info which is on the map.</td>
+</tr>
+<tr>
+<td>SPM.EXM.02</td>
+<td>1.1.1</td>
+<td>High</td>
+<td>Click onto the character for moving to on the map. (1 square move into left, right, up, or down in each time)</td>
+</tr>
+<tr>
+<td>SPM.EXM.03</td>
+<td>1.1.1</td>
+<td>High</td>
+<td>Click onto an enemy for looking enemy's info which is on the map.</td>
+</tr>
+<tr>
+<td>SPM.EXM.04</td>
+<td>1.1.1</td>
+<td>High</td>
+<td>Dropping character into free space on the map.</td>
+</tr>
+</tbody>
+</table>
+## 10. Detailed Test Cases
+### 10.1 GUI.SP_BTN
+TC ID	:	GUI.SP_BTN
+Purpose	:	Select “Play Single Player” button.
+Requirements	:	1.1.1
+Priority	:	High
+Category	:	Acceptance
+Est. Time Needed	:	1 minutes
+Dependency	:	The similation is executed.
+Setup	:	The similation need install.
+Procedure	:	[A01] 	Select “Player Single Player” button from main menu.
+[V01]  “Select Character Classes” will be displayed
+
+Cleanup
+
+
+
+	:	Exit.
