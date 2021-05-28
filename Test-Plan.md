@@ -44,3 +44,20 @@
 10.17 SPM.EXM.04  
 ## 1. Test Plan Identifier
 Ceng408.TP.2021
+## 2. Introduction
+<table role="table">
+<thead>
+<tr>
+<th>Version No</th>
+<th>Description of Changes</th>
+<th>Date</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1.0</td>
+<td>First Version</td>
+<td>April 2021</td>
+</tr>
+</tbody>
+</table> 
