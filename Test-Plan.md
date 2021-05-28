@@ -8,8 +8,8 @@
 2.4 Terminology  
 3. Features To Be Tested  
 3.1 Graphical User Interface (GUI)  
-&emsp;3.1.1 Menu Page (MP)   
-&emsp;3.1.2 Game Page (GP)   
+&nbsp;3.1.1 Menu Page (MP)   
+&nbsp;3.1.2 Game Page (GP)   
 4. Features Not To Be Tested  
 5. Item Pass/Fail Criteria  
 5.1 Exit Criteria  
@@ -17,13 +17,13 @@
 7. Schedule  
 8. Test Design Specifications  
 8.1 Graphical User Interface (GUI)  
-&emsp;8.1.1 Subfeatures To Be Tested for User   
-&nbsp;8.1.1.1 Play Single
-&emsp;8.1.2 Subfeatures Not To Be Tested   
-&emsp;8.1.3 Approach   
-&emsp;8.1.4 Item Pass/Fail Criteria   
-&emsp;8.1.5 Test Case   
-&emsp;8.1.6 Single Player   
+&nbsp;8.1.1 Subfeatures To Be Tested for User   
+&emsp;8.1.1.1 Play Single
+&nbsp;8.1.2 Subfeatures Not To Be Tested   
+&nbsp;8.1.3 Approach   
+&nbsp;8.1.4 Item Pass/Fail Criteria   
+&nbsp;8.1.5 Test Case   
+&nbsp;8.1.6 Single Player   
 9. Detailed Test  
 9.1 GUI.SP_BTN  
 9.2 GUI.SCC_BTN  
