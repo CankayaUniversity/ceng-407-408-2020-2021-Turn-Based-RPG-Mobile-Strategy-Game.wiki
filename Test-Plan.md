@@ -59,7 +59,7 @@
 ## 1. Test Plan Identifier
 Ceng408.TP.2021
 ## 2. Introduction
-### 2.1
+## 2.1
 <table role="table">
 <thead>
 <tr>
@@ -76,9 +76,9 @@ Ceng408.TP.2021
 </tr>
 </tbody>
 </table>
-### 2.2
+## 2.2
 Users of Clash of Honor indicated in SRS document will test the game. Buttons,characters and game system features will be tested.
-### 2.3 Scope
+## 2.3 Scope
 Test plan, test cases and test design features will be reached in that document.
 ### 2.4 Definitions, Acronyms and Abbreviations
 <table role="table">
