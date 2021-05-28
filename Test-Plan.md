@@ -172,6 +172,7 @@ Requirements for the test environment:
 </tr>
 </tbody>
 </table>
+
 ## 8. Test Design Specifitaions
 The Test Design Specification will be written for the following top-level functionality.
 ### 8.1 Subfeatures to be tested for User
@@ -320,6 +321,7 @@ There is no subfeatures to be tested for Item Pass/Fail Criteria.
 </tr>
 </tbody>
 </table>
+
 ## 10. Detailed Test Cases
 ### 10.1 GUI.SP_BTN
 TC ID	:	GUI.SP_BTN
