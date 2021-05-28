@@ -60,7 +60,7 @@
 Ceng408.TP.2021
 ## 2. Introduction
 ### 2.1 Version Control
-<table role="table">
+<table role="version_table">
 <thead>
 <tr>
 <th>Version No</th>
@@ -75,7 +75,7 @@ Ceng408.TP.2021
 <td>April 2021</td>
 </tr>
 </tbody>
-</table>
+</table>  
 ### 2.2
 Users of Clash of Honor indicated in SRS document will test the game. Buttons,characters and game system features will be tested.
 ### 2.3 Scope
