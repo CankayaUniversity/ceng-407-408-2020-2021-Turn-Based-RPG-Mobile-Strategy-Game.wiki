@@ -18,12 +18,25 @@
 8. Test Design Specifications  
 8.1 Graphical User Interface (GUI)  
 &nbsp;8.1.1 Subfeatures To Be Tested for User   
-&emsp;8.1.1.1 Play Single
+&emsp;8.1.1.1 Play Single   
+&emsp;8.1.1.2 Select Character Classes (GUI.SCC_BTN)  
+&emsp;8.1.1.3 Select Map (GUI.SlMAP_BTN)  
+&emsp;8.1.1.4 Ready(GUI.RDY_BTN)  
+&emsp;8.1.1.5 Tutorial(GUI.TUT_BTN)  
+&emsp;8.1.1.6 Exit  (GUI.EXT_BTN)  
+&emsp;8.1.1.7 Pause (GUI.P_BTN)  
+&emsp;8.1.1.8 Continue (GUI.CNT_BTN)  
+&emsp;8.1.1.9 Sound On/Off Buttın (GUI.MOF_BTN)  
+&emsp;8.1.1.10 Credits (GUI.CR_BTN)  
+&emsp;8.1.1.11 Options (GUI.OPT_BTN)  
+&emsp;8.1.1.12 Scoreboard (GUI.SB_BTN)  
 &nbsp;8.1.2 Subfeatures Not To Be Tested   
 &nbsp;8.1.3 Approach   
 &nbsp;8.1.4 Item Pass/Fail Criteria   
 &nbsp;8.1.5 Test Case   
 &nbsp;8.1.6 Single Player   
+&emsp;8.1.6.1 Subfeatures to be tested  
+&emsp;8.1.6.2 Test Cases  
 9. Detailed Test  
 9.1 GUI.SP_BTN  
 9.2 GUI.SCC_BTN  
