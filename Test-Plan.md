@@ -324,19 +324,14 @@ There is no subfeatures to be tested for Item Pass/Fail Criteria.
 
 ## 10. Detailed Test Cases
 ### 10.1 GUI.SP_BTN
-TC ID<t>:<t>GUI.SP_BTN<br>
-Purpose	:	Select “Play Single Player” button.
-Requirements	:	1.1.1
-Priority	:	High
-Category	:	Acceptance
-Est. Time Needed	:	1 minutes
-Dependency	:	The similation is executed.
-Setup	:	The similation need install.
-Procedure	:	[A01] 	Select “Player Single Player” button from main menu.
-[V01]  “Select Character Classes” will be displayed
+TC ID\t:\tGUI.SP_BTN<br>
+Purpose	:	Select “Play Single Player” button.<br>
+Requirements	:	1.1.1<br>
+Priority	:	High<br>
+Category	:	Acceptance<br>
+Est. Time Needed	:	1 minutes<br>
+Dependency	:	The similation is executed.<br>
+Setup	:	The similation need install.<br>
+Procedure	:	[A01] 	Select “Player Single Player” button from main menu. [V01]  “Select Character Classes” will be displayed<br>
 
-Cleanup
-
-
-
-	:	Exit.
+Cleanup	:	Exit.
