@@ -42,5 +42,5 @@
 10.15 SPM.EXM.01  
 10.16 SPM.EXM.01  
 10.17 SPM.EXM.04  
-## 1. Test Plan Identifier  
+## 1. Test Plan Identifier
 Ceng408.TP.2021
