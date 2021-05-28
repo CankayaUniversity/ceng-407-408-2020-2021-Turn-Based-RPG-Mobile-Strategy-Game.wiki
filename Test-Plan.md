@@ -324,7 +324,7 @@ There is no subfeatures to be tested for Item Pass/Fail Criteria.
 
 ## 10. Detailed Test Cases
 ### 10.1 GUI.SP_BTN
-TC ID</t>:</t>GUI.SP_BTN</br>
+TC ID<t>:<t>GUI.SP_BTN<br>
 Purpose	:	Select “Play Single Player” button.
 Requirements	:	1.1.1
 Priority	:	High
