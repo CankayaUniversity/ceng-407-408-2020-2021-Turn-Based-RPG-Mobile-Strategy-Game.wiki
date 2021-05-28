@@ -51,10 +51,9 @@
 9.11 GUI.OPT_BTN  
 9.12 GUI.SB_BTN  
 9.13 SPM.EXM.01  
-9.14 SPM.EXM.01  
-9.15 SPM.EXM.01  
-9.16 SPM.EXM.01  
-9.17 SPM.EXM.04  
+9.14 SPM.EXM.02  
+9.15 SPM.EXM.03  
+9.16 SPM.EXM.04  
 10. References
 ## 1. Test Plan Identifier
 Ceng408.TP.2021
@@ -322,8 +321,8 @@ There is no subfeatures to be tested for Item Pass/Fail Criteria.
 </tbody>
 </table>
 
-## 10. Detailed Test Cases
-### 10.1 GUI.SP_BTN
+## 9. Detailed Test Cases
+### 9.1 GUI.SP_BTN
 TC ID           :       GUI.SP_BTN<br>
 Purpose         :       Select “Play Single Player” button.<br>
 Requirements	:       1.1.1<br>
@@ -335,15 +334,184 @@ Setup           :       The similation need install.<br>
 Procedure	:       [A01] 	Select “Player Single Player” button from main menu. [V01]  “Select Character Classes” will be displayed<br>
 Cleanup	        :       Exit.
 
-### 10.2 GUI.SCC_BTN
+### 9.2 GUI.SCC_BTN
+TC ID : GUI.SCC_BTN<br>
+Purpose	: Select “Select Character Class” button.<br>
+Requirements : 1.1.1<br>
+Priority : High<br>
+Category : Acceptance<br>
+Est. Time Needed : 1 minutes<br>
+Dependency : The similation is executed.<br>
+Setup : The similation need install.<br>
+Procedure : [A01] Select “Player Single Player” button from main menu. [A02] Select “Select Character” button. [V01]  Characters will be displayed. [V02]  “Select Map” will be displayed.<br>
+Cleanup	: Exit.
+
+### 9.3 GUI.SLMAP_BTN
 TC ID	:	GUI.SCC_BTN<br>
-Purpose	:	Select “Select Character Class” button.<br>
+Purpose	:	Select “Select Map” button.<br>
+Requirements	:	1.1.1<br>
+Priority	:	Medium<br>
+Category	:	Acceptance<br>
+Est. Time Needed	:	2 minutes<br>
+Dependency	:	The similation is executed.<br>
+Setup	:	The similation need install.<br>
+Procedure	:	[A01] 	Select “Player Single Player” button from main menu. [A02] Select “Select Character” button. [A03] Select “Select Map” button. [V01] Ready button will be seen in the screen.<br>
+Cleanup	:	Exit.
+
+### 9.4 GUI.RDY_BTN
+TC ID	:	GUI.RDY_BTN<br>
+Purpose	:	Select “Ready” button.<br>
 Requirements	:	1.1.1<br>
 Priority	:	High<br>
 Category	:	Acceptance<br>
-Est. Time Needed	:	1 minutes<br>
+Est. Time Needed	:	2 minutes<br>
 Dependency	:	The similation is executed.<br>
 Setup	:	The similation need install.<br>
-Procedure	:	[A01] 	Select “Player Single Player” button from main menu. [A02] Select “Select Character” button. [V01]  Characters will be displayed. [V02]  “Select Map” will be displayed.<br>
+Procedure	:	[A01] Select “Player Single Player” button from main menu. [A02] Select “Select Character” button. [A03] Select “Select Map” button. [A04] Select “Ready” button. [V01] Game will start after you press ready button.<br>
 Cleanup	:	Exit.
 
+### 9.5 GUI.TUT_BTN
+TC ID	:	GUI.TUT_BTN<br>
+Purpose	:	Select “Tutorial” button.<br>
+Requirements	:	1.1.1<br>
+Priority	:	High<br>
+Category :	Acceptance<br>
+Est. Time Needed : 1 minutes<br>
+Dependency	:	The similation is executed.<br>
+Setup	:	The similation need install.<br>
+Procedure	:	[A01] 	Select “Tutorial” button in the Main Menu.<br>
+[V01]  Players will see how to play Clash of Honor.<br>
+Cleanup	:	Exit.
+
+### 9.6 GUI.EXT_BTN
+TC ID	:	GUI.EXT_BTN<br>
+Purpose	:	Select “Exit” button.<br>
+Requirements	:	1.1.1<br>
+Priority	:	High<br>
+Category	:	Acceptance<br>
+Est. Time Needed	:	4 minutes<br>
+Dependency	:	The similation is executed.<br>
+Setup	:	The similation need install.<br>
+Procedure	:	[A01] 	Select “Exit” button in Main Menu. [V01] Game will close. [A02] Select “Exit” button in Game Mode. [VO2] Game will close.<br>
+Cleanup	:	Exit.
+
+### 9.7 GUI.P_BTN
+TC ID :	GUI.P_BTN<br>
+Purpose	: Select “Pause” button.<br>
+Requirements : 1.1.1<br>
+Priority : Medium<br>
+Category : Acceptance<br>
+Est. Time Needed : 3 minutes<br>
+Dependency : The similation is executed.<br>
+Setup :	The similation need install.<br>
+Procedure : [A01] Select “Pause” button in the Game mode. [V01] Continue,Sound On/OFF and Exit will be displayed screen.<br>
+Cleanup	: Continue
+
+### 9.8 GUI.CNT_BTN
+TC ID : GUI.CNT_BTN<br>
+Purpose	: Select “Continue” button.<br>
+Requirements : 1.1.1<br>
+Priority : High<br>
+Category : Acceptance<br>
+Est. Time Needed	:	2 minutes<br>
+Dependency : The similation is executed.<br>
+Setup : The similation need install.<br>
+Procedure : [A01] Select “Continue” button in the game mode. [V01] Player continue to play the game.<br>
+Cleanup	: Continue
+
+### 9.9 GUI.SLMAP_BTN
+TC ID : GUI.MOF_BTN<br>
+Purpose	: Select “Sound ON/OFF” button.<br>
+Requirements : 1.1.1<br>
+Priority : Low<br>
+Category : Acceptance<br>
+Est. Time Needed : 2 minutes<br>
+Dependency : The similation is executed.<br>
+Setup : The similation need install.<br>
+Procedure : [A01] Select “Sound On/OFF” button in the Main Menu. [V01] Sound open/close. [A02] Select “Sound On/OFF” button in the Game mode to select Pause button. [V02] Sound open/close.<br>
+Cleanup	: Exit/Continue
+
+### 9.10 GUI.CR_BTN
+TC ID :	GUI.CR_BTN<br>
+Purpose : Select “Credits” button.<br>
+Requirements : 1.1.1<br>
+Priority : Low<br>
+Category : Acceptance<br>
+Est. Time Needed : 1 minutes<br>
+Dependency : The similation is executed.<br>
+Setup : The similation need install.<br>
+Procedure : [A01] Select “Credits” button in the Main Menu. [V01] Player will see every role in the production of the game.
+Cleanup : Exit.
+
+### 9.11 GUI.OPT_BTN
+TC ID	:	GUI.OPT_BTN<br>
+Purpose	:	Select “Options” button.<br>
+Requirements	:	1.1.1<br>
+Priority	:	Medium<br>
+Category	:	Acceptance<br>
+Est. Time Needed	:	3 minutes<br>
+Dependency	:	The similation is executed.<br>
+Setup	:	The similation need install.<br>
+Procedure	:	[A01] Select “Options” button. [V01]  Player can take a break during the match.Then continue or exit.<br>
+Cleanup	:	Exit.
+
+### 9.12 GUI.SB_BTN
+TC ID	:	GUI.SB_BTN<br>
+Purpose	:	Select “Scoreboard” button.<br>
+Requirements	:	1.1.1<br>
+Priority	:	Medium<br>
+Category	:	Acceptance<br>
+Est. Time Needed	:	2 minutes<br>
+Dependency	:	The similation is executed.<br>
+Setup	:	The similation need install.<br>
+Procedure	: [A01] Select “Scoreboard” button. [V01]  Player can see every scores.<br>
+Cleanup	:	Exit.
+
+### 9.13 SPM.EXM.01
+TC ID	:	SPM_EXM_01<br>
+Purpose	:	Click onto an enemy for looking enemy's info which is on the map.<br>
+Requirements	:	1.1.1<br>
+Priority	:	High<br>
+Category	:	Acceptance<br>
+Est. Time Needed	:	3 minutes<br>
+Dependency	:	The similation is executed.<br>
+Setup	:	The similation need install.<br>
+Procedure	: [A01] Select “Player Single Player” button from main menu. [A02] Select “Select Character” button. [A03] Select “Select Map” button
+[A04] Select “Ready” button. [A05] Select, and Click onto an enemy.<br>
+Cleanup	:	Exit.
+
+### 9.14 SPM.EXM.02
+TC ID	:	SPM_EXM_02<br>
+Purpose	:	Click onto the character for moving to on the map. (1 square move into left, right, up, or down in each time)<br>
+Requirements	:	1.1.1<br>
+Priority	:	High<br>
+Category	:	Acceptance<br>
+Est. Time Needed	:	3 minutes<br>
+Dependency	:	The similation is executed.<br>
+Setup	:	The similation need install.<br>
+Procedure	: [A01] 	Select “Player Single Player” button from main menu. [A02] Select “Select Character” button.[A03] Select “Select Map” button. [A04] Select “Ready” button. [A05] Click onto the character.  <br>
+Cleanup	:	Exit.
+
+### 9.15 SPM.EXM.03
+TC ID	:	SPM_EXM_03<br>
+Purpose	:	Click onto an enemy for looking enemy's info which is on the map.<br>
+Requirements	:	1.1.1<br>
+Priority	:	High<br>
+Category	:	Acceptance<br>
+Est. Time Needed	:	3 minutes<br>
+Dependency	:	The similation is executed.<br>
+Setup	:	The similation need install.<br>
+Procedure	: [A01] Select “Player Single Player” button from main menu. [A02] Select “Select Character” button. [A03] Select “Select Map” button. [A04] Select “Ready” button. [A05] Click onto an enemy.<br>
+Cleanup	:	Exit.
+
+### 9.16 SPM.EXM.04
+TC ID	:	SPM_EXM_04<br>
+Purpose	:	Dragging character into free space on the map.<br>
+Requirements	:	1.1.1<br>
+Priority	:	High<br>
+Category	:	Acceptance<br>
+Est. Time Needed	:	3 minutes<br>
+Dependency	:	The similation is executed.<br>
+Setup	:	The similation need install.<br>
+Procedure	: [A01] Select “Player Single Player” button from main menu. [A02] Select “Select Character” button. [A03] Select “Select Map” button. [A04] Select “Ready” button. [A05] Dragging character into free space.<br>
+Cleanup	:	Exit.
