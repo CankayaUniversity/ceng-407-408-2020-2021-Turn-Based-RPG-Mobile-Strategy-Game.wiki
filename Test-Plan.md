@@ -75,7 +75,8 @@ Ceng408.TP.2021
 <td>April 2021</td>
 </tr>
 </tbody>
-</table>  
+</table>
+
 ### 2.2
 Users of Clash of Honor indicated in SRS document will test the game. Buttons,characters and game system features will be tested.
 ### 2.3 Scope
@@ -119,6 +120,7 @@ Test plan, test cases and test design features will be reached in that document.
 </tr>
 </tbody>
 </table>
+
 ## 3. Features To Be Tested
 This section provides a list of all the main features to be tested and a brief explanation. A Test Design Specification for each major feature will be attached at the end of this document.
 ### 3.1 Graphical User Interface
