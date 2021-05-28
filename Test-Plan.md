@@ -174,13 +174,13 @@ Requirements for the test environment:
 The Test Design Specification will be written for the following top-level functionality.
 &nbsp; 8.1.1 Graphical User Face (GUI)
 &emsp; 8.1.1.1 User can select Play Single Player mode by clicking the Single Player button.
-&emsp; 8.1.1.2  
-&emsp; 8.1.1.3  
-&emsp; 8.1.1.4  
-&emsp; 8.1.1.5  
-&emsp; 8.1.1.6  
-&emsp; 8.1.1.8  
-&emsp; 8.1.1.9  
-&emsp; 8.1.1.10  
-&emsp; 8.1.1.11  
-&emsp; 8.1.1.12  
+&emsp; 8.1.1.2 <br>
+&emsp; 8.1.1.3 <br>
+&emsp; 8.1.1.4 <br>
+&emsp; 8.1.1.5 <br>
+&emsp; 8.1.1.6 <br>
+&emsp; 8.1.1.8 <br>
+&emsp; 8.1.1.9 <br>
+&emsp; 8.1.1.10 <br>
+&emsp; 8.1.1.11 <br>
+&emsp; 8.1.1.12 <br>
