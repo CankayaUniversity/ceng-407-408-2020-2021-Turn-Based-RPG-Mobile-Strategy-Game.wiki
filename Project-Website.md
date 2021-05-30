@@ -1,1 +1,1 @@
-**[Click here to reach our project website!](https://aoguzkaya.wixsite.com/xgame)**
+**[Click here to reach our project website!](https://aoguzkaya.wixsite.com/clashofhonor)**
