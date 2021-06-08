@@ -14,7 +14,7 @@ Main Menu
 * Select Character Classes:
 * Sound On/Off:
 *Credits:
-*Exit:
+* Exit:
 ## Single Player Mode
 ## Map Select
 ## Tutorial
