@@ -67,7 +67,7 @@ The theme of Clash of Honor provides experience based on RPG games and some type
 </table>  
   
 ### 1.4 Motivation
-We are students in the senior year of the computer engineering department and we are interested in the game. As a crew, our aim in this project to make a turn-based RPG game. We intention to it run on smartphones and tablets. We also use unity and blender. We need to use C# programmingi language for unity.
+We are students in the senior year of the computer engineering department and we are interested in the game. As a crew, our aim in this project to make a turn-based RPG game. We intention to it run on smartphones and tablets. We also use unity and mixamo. We need to use C# programmingi language for unity.
 ### 1.5 Overview
 This part ensures to us that get knowledge regarding the substances of the rest of the document as follows: First, Part 1 acquaints us to get common information about The Software Design Document and grants information about how the software is bodied. secondly, Part 2 describes the problems and shows the elaborations of the construction of protection alongside class architecture. Thirdly, Part 3 symbolizes and clarifies the use-case diagram of the system that is designed with situations in the SRSi document. Finally, Part 4 provides information about how we do modeling and mentions which modeling we used.
 ## 2. Design Overview
