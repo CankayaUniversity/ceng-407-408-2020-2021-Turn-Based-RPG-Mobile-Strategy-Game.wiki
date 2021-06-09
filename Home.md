@@ -1,7 +1,8 @@
 Welcome to the CENG407-408 2020-2021 Turn-Based RPG Mobile Strategy-Game Project wiki!
 
-## Advisor:
+## Advisors:
 Dr. Hüseyin TEMUÇİN
+Dr. Roya CHOUPANI
 
 ## Team Members:
 
