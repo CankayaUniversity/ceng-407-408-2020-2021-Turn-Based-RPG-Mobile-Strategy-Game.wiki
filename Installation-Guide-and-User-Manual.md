@@ -1,4 +1,4 @@
-# APPENDIX A:Installation Guide
+# APPENDIX A: Installation Guide
 ### 1. Requirements
 * 
 * 
