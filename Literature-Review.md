@@ -35,5 +35,3 @@ We started playing strategy games long before we had computers. In human history
 
 ## Conclusion
 The game engines contain the necessary materials for game developers. Game engines are the skeleton of the game. The software you need is supported by game engines. This software connects to scenes, color, sound, physics, and animation. Today's modern game engines provide realistic graphics. Game engine selection can push the quality of the game forward or backward in any aspect. All known game engines have their own methods and features. We will design and develop the game via Unity.
-
-## References
