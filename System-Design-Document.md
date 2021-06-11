@@ -109,7 +109,7 @@ BASIC SEQUENCE:
 -None.  
 **Post Conditions:** None  
 **Priority:** Medium
-## Use Case Realizations
+## 3. Use Case Realizations
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/Use%20Case%20Realizations.png" alt="Use_Case_Realizations"><br>  
 ### 3.1 Brief Description of Figure  
 The figure shows the Clash of Honor with its information. The system we designed is shown in the diagram above. The system consists of 3 main topics and their sub-topics.
