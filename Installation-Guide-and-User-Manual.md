@@ -13,7 +13,7 @@ Main Menu
 * Tutorial:
 * Select Character Classes:
 * Sound On/Off:
-*Credits:
+* Credits:
 * Exit:
 ## Single Player Mode
 ## Map Select
