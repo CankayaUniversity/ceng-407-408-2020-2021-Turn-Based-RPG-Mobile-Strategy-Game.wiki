@@ -1,1 +1,1 @@
-[Click here to reach to our poster!](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/ClashofHonor_Poster.pptx)
+[Click here to reach our poster!](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/ClashofHonor_Poster.pptx)
