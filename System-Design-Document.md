@@ -81,7 +81,8 @@ Players will see “Single player”, “Options”, “Credits”, “Tutorial�
 ### 2.3.1 Class Diagram
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/ClassDiagram.png" alt="Class_Diagram"><br>
 ### 2.3.2 Activity Diagram
-Figure 2 shows how we created the game scenario as an activity diagram. The player enters the game, sees the character class selection screen. If the player tries to move to the next stage without selecting character classes, he sees the character class selection screen again. After the player has chosen the character classes, they must select the map.Then game starts.
+Figure 2 shows how we created the game scenario as an activity diagram. The player enters the game, sees the character class selection screen. If the player tries to move to the next stage without selecting character classes, he/she sees the character class selection screen again. After the player has chosen the character classes, they must select the map.Then game starts.
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/Activity_Last.png" alt="Activity_Diagram"><br>
 ### 2.3.3 Play Menu  
 **Summary:** This game system is used by players. The players can select character classes and the map.  
 **Actor:** Player  
@@ -108,7 +109,8 @@ BASIC SEQUENCE:
 -None.  
 **Post Conditions:** None  
 **Priority:** Medium
-## Use Case Realizations  
+## Use Case Realizations
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/Use%20Case%20Realizations.png" alt="Use_Case_Realizations"><br>  
 ### 3.1 Brief Description of Figure  
 The figure shows the Clash of Honor with its information. The system we designed is shown in the diagram above. The system consists of 3 main topics and their sub-topics.
 #### 3.1.1 Graphical User Interface (GUI)  
