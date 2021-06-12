@@ -2,7 +2,7 @@
 ## Table of Contents
 1. Test Plan Identifier  
 2. Introduction  
-2.1 Version Control  
+2.1 Version Control   
 2.2 Overview  
 2.3 Scope  
 2.4 Terminology  
