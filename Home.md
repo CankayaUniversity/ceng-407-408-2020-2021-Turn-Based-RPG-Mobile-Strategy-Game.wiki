@@ -1,7 +1,7 @@
 Welcome to the CENG407-408 2020-2021 Turn-Based RPG Mobile Strategy-Game Project wiki!
 
 * ### [Click here to watch our official game trailer!](https://youtu.be/XmawaXsLuAU)<br>
-* ### [Click here to watch our project demo!](https://youtu.be/HwaCRCfRlGc)
+*# [Click here to watch our project demo!](https://youtu.be/HwaCRCfRlGc)
 
 ## Advisors:
 * ## Dr. Hüseyin TEMUÇİN
@@ -9,10 +9,10 @@ Welcome to the CENG407-408 2020-2021 Turn-Based RPG Mobile Strategy-Game Project
 
 ## Team Members:
 
-## * Işık ALTUNTAŞ - 201611413
-## * Oğuzhan KAYA  - 201611035
-## * Bülent Yetkin TÜMEN - 201611057
-## * Tolga GENÇ - 201711028
+* ##  Işık ALTUNTAŞ - 201611413
+* ##  Oğuzhan KAYA  - 201611035
+* ##  Bülent Yetkin TÜMEN - 201611057
+* ##  Tolga GENÇ - 201711028
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/Poster_ClashOfHonor.jpg)
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/ClashOfHonor_Intro.gif)
