@@ -21,7 +21,7 @@
 &emsp;3.1.2 Data Source  
 &emsp;3.1.3 User  
 4 Environment
-## 1.Introduction
+## 1 Introduction
 The Software Design Document contains instructions about how the software should be bodied. elaborations of the system contain some graphical demonstrations like class diagrams, use case models, etc. This document aims to conduct a scheme that can be with ease understood by any relevant user heading this paper.
 ### 1.1 Scope  
 Sketched on the areas of map and objects in it,Clash of Honor aims to develop a computer game by Unity and Mixamo for graphics.In the Software Design Document, all constituents and planning of the system are clarified for each model. This documentation can be used as a guide for implementation.
