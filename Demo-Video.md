@@ -1,1 +1,1 @@
-## Soon!
+[Click here to watch our project demo!](https://youtu.be/FtgCr84BDPI)
