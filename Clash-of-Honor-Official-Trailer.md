@@ -1,1 +1,1 @@
-##Soon!
+[Click here to watch our official game trailer!](https://youtu.be/XmawaXsLuAU)
