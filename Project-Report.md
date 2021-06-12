@@ -1,12 +1,12 @@
 # Project Report
 ## Table of Contents
-1. LR  
+1 LR  
 1.1 Introduction  
 1.2 Game Engines  
 1.3 Choosing The Right Game Engine  
 1.4 Turn-Based Games  
 1.5 Conclusion  
-2. SRS  
+2 SRS  
 2.1 Introduction  
 &emsp;2.1.1 Purpose  
 &emsp;2.1.2 Scope of Project  
@@ -32,7 +32,7 @@
 &emsp;&emsp;2.3.2.2 Performance  
 &emsp;&emsp;2.3.2.3 Usability  
 &emsp;&emsp;2.3.2.4 Safety Requirements  
-3. SDD
+3 SDD
 3.1 Introduction  
 &emsp;3.1.1 Scope  
 &emsp;3.1.2 Purpose  
@@ -52,6 +52,7 @@
 &emsp;3.4.3 Data Source  
 &emsp;3.4.4 User  
 3.5 Environment  
+## 1 Literature Review
 ## 1.1 Introduction  
 The turn-based strategy game is a strategy game that players play in turn (usually a sort of war game, especially a strategic-level war game). Before computer games came out, people were able to play turn-based games such as chess and checkers on board. This trend continued with games such as battleship and monopoly after computer games came out, and these games are now being played on computers. This is different from real-time strategy in which all players play at the same time, just like chess, players can think for a certain amount of time before making their moves. While turn-based games prefer more strategic and transparent play, it can be a bit boring for players who are used to action-oriented games. The moves made in turn-based games can cause trade-offs and thus the game can go to different stages.  
 ## 1.2 Game Engines  
@@ -82,7 +83,7 @@ We started playing strategy games long before we had computers. In human history
 
 ## Conclusion
 The game engines contain the necessary materials for game developers. Game engines are the skeleton of the game. The software you need is supported by game engines. This software connects to scenes, color, sound, physics, and animation. Today's modern game engines provide realistic graphics. Game engine selection can push the quality of the game forward or backward in any aspect. All known game engines have their own methods and features. We will design and develop the game via Unity.  
-## 2. SRS  
+## 2 SRS  
 ## 2.1 Introduction  
 The subsequent subdivisions are a conspectus of the overall Software Requirements Specification (SRS) document. The subsequent subdivisions are a conspectus of the overall Software Requirements Specification (SRS) document.
 ### 2.1.1 Purpose  
