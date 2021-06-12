@@ -1,21 +1,21 @@
 # Test Plan
 ## Table of Contents
-1. Test Plan Identifier  
-2. Introduction  
+1 Test Plan Identifier  
+2 Introduction  
 2.1 Version Control   
 2.2 Overview  
 2.3 Scope  
 2.4 Terminology  
-3. Features To Be Tested  
+3 Features To Be Tested  
 3.1 Graphical User Interface (GUI)  
 &nbsp;3.1.1 Menu Page (MP)   
 &nbsp;3.1.2 Game Page (GP)   
-4. Features Not To Be Tested  
-5. Item Pass/Fail Criteria  
+4 Features Not To Be Tested  
+5 Item Pass/Fail Criteria  
 5.1 Exit Criteria  
-6. Environmental Needs  
-7. Schedule  
-8. Test Design Specifications  
+6 Environmental Needs  
+7 Schedule  
+8 Test Design Specifications  
 8.1 Graphical User Interface (GUI)  
 &nbsp;8.1.1 Subfeatures To Be Tested for User   
 &emsp;8.1.1.1 Play Single   
@@ -37,7 +37,7 @@
 &nbsp;8.1.6 Single Player   
 &emsp;8.1.6.1 Subfeatures to be tested  
 &emsp;8.1.6.2 Test Cases  
-9. Detailed Test  
+9 Detailed Test  
 9.1 GUI.SP_BTN  
 9.2 GUI.SCC_BTN  
 9.3 GUI.SLMAP_BTN  
