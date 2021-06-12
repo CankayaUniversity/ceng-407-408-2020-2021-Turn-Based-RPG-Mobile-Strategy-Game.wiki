@@ -1,4 +1,4 @@
-Welcome to the CENG407-408 2020-2021 Turn-Based RPG Mobile Strategy-Game Project wiki!
+## Welcome to the CENG407-408 2020-2021 Turn-Based RPG Mobile Strategy-Game Project wiki!
 
 * ### [Click here to watch our official game trailer!](https://youtu.be/XmawaXsLuAU)<br>
 * ### [Click here to watch our project demo!](https://youtu.be/HwaCRCfRlGc)
