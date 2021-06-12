@@ -1,11 +1,11 @@
 # System Requirements Specification
 ## Table of Contents
-1. Introduction  
+1 Introduction  
 1.1 Purpose  
 1.2 Scope of Project  
 1.3 Definitions, Acronyms and Abbreviations  
 1.4 Overview  
-2. Overall Description  
+2 Overall Description  
 2.1 Product Perspective  
 2.2 Memory Constraint  
 2.3 Operations  
@@ -13,7 +13,7 @@
 2.5 User Characteristics  
 2.6 Constraints  
 2.7 Assumptions and Dependencies  
-3. Specific Requirements  
+3 Specific Requirements  
 3.1 External Interface Requirements  
 &emsp;3.1.1 User Interfaces  
 &emsp;3.1.2 Hardware Interfaces  
@@ -25,7 +25,7 @@
 &emsp;3.2.2 Performance  
 &emsp;3.2.3 Usability  
 &emsp;3.2.4 Safety Requirements
-## 1.Introduction  
+## 1 Introduction  
 The subsequent subdivisions are a conspectus of the overall Software Requirements Specification (SRS) document. The subsequent subdivisions are a conspectus of the overall Software Requirements Specification (SRS) document.
 ### 1.1 Purpose  
 This document contains a software requirement specification for the Turn-Based RPG Mobile Strategy Game project which will be run on Android, iOS. The master aim of this testimonial is to grant elaborated knowledge regarding the functionalities, limitations, and software requirements of the project. The goal of this document is defining the game project what is named Clash of Honor. The leading objective of the project is to develop a superior standard Turn-Based RPG Strategy game, which available on Android, iOS platforms. The game has one singleplayer mode.
@@ -73,7 +73,7 @@ Clash of Honor is a turn-based RPG mobile strategy game available on Android and
 
 ### 1.4 Overview
 This document has 3 main parts. The first portion, “Introduction” usually clarifies the primary aim, content, and definitions, Acronyms, and Abbreviations of this project. The second portion, “Overall Description” demonstrates the tract surrounding and all-duty requirements on together use case diagrams. The third portion, “Specification of Requirements” has an overelaborate clarification of necessities, nonfunctional necessities with use cases and interfaces.
-## 2. Overall Description
+## 2 Overall Description
 ### 2.1 Product Perspective
 Clash of Honor is a smartphone that will be made in Unity Game Engine. The has an only a singleplayer mode. When the player launches the game, the main menu will be displayed. Players can select singleplayer, options, and exit. When the player selects singleplayer mode, players will see the choosing character classes menu. Each player can choose only 4-character classes out of 8 main character classes. Each character class has different characteristics, characters are determined to complement each other, and players try to beat enemy. The aim of the singleplayer mode is to win the game by determining a better strategy than the opponent.
 ### 2.2 Memory Constraints
@@ -98,7 +98,7 @@ Exit: Player can quit the game.
 We are planning to get going our product on mobile devices compatible with Android and iOS. We aim to support Android 5.0+ and at least iOS 9. Singleplayer way works without internet.
 ### 2.7 Assumptions and Dependencies  
 The Unity game engine intends to be our platform because this is where we make the game and transfer it to mobile devices.
-## Specific Requirements
+## 3 Specific Requirements
 ### 3.1 External Interface Requirements
 #### 3.1.1 User Interfaces  
 The game has a GUI it can be run on iOS and Android devices.  
