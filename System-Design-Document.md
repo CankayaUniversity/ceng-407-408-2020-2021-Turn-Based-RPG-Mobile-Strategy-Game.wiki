@@ -1,13 +1,13 @@
 # System Design Document
 ## [Click here to download System Design Document](https://drive.google.com/file/d/1uVYE7rheYqS5luScRkCNTjTp4m5GfZbr/view?usp=sharing)
 ## Table of Contents
-1. Introduction  
+1 Introduction  
 1.1 Scope  
 1.2 Purpose  
 1.3 Definitions, Acronyms, and Abbreviations  
 1.4 Motivation
 <br>1.5 Overview  
-2. Design Overview  
+2 Design Overview  
 2.1 System Design Approach  
 2.2 Used Tools  
 2.3 Architecture Design of Simulation  
@@ -15,12 +15,12 @@
 &emsp;2.3.2 Activity Diagram  
 &emsp;2.3.3 Play Menu  
 &emsp;2.3.4 Options Menu  
-3. Use Case Realizations  
+3 Use Case Realizations  
 3.1 Brief Description of Figure  
 &emsp;3.1.1 Graphical User InterFace (GUI)   
 &emsp;3.1.2 Data Source  
 &emsp;3.1.3 User  
-4. Environment
+4 Environment
 ## 1.Introduction
 The Software Design Document contains instructions about how the software should be bodied. elaborations of the system contain some graphical demonstrations like class diagrams, use case models, etc. This document aims to conduct a scheme that can be with ease understood by any relevant user heading this paper.
 ### 1.1 Scope  
@@ -71,7 +71,7 @@ The theme of Clash of Honor provides experience based on RPG games and some type
 We are students in the senior year of the computer engineering department and we are interested in the game. As a crew, our aim in this project to make a turn-based RPG game. We intention to it run on smartphones and tablets. We also use unity and mixamo. We need to use C# programmingi language for unity.
 ### 1.5 Overview
 This part ensures to us that get knowledge regarding the substances of the rest of the document as follows: First, Part 1 acquaints us to get common information about The Software Design Document and grants information about how the software is bodied. secondly, Part 2 describes the problems and shows the elaborations of the construction of protection alongside class architecture. Thirdly, Part 3 symbolizes and clarifies the use-case diagram of the system that is designed with situations in the SRSi document. Finally, Part 4 provides information about how we do modeling and mentions which modeling we used.
-## 2. Design Overview
+## 2 Design Overview
 ### 2.1 System Design Approach  
 In our game project, we decided to use SCRUM to build a successful project plan. SCRUM is used to administrate complicated software processes. It ensures us to succeed in the aim with regular feedback and planning. In this sense, it has a need-oriented and elastic structure. Since it is shaped according to the needs of the game, it also provides us with structuring according to the feedback. Our communication and teamwork are important. In this way, we have online meetings every week, and with those meetings, we improve ourselves to get fewer errors and more efficiency from our project. Thus, it motivates our project team to make continuous improvements by resolving the problems that arise.
 ### 2.2 Used Tools  
@@ -109,7 +109,7 @@ BASIC SEQUENCE:
 -None.  
 **Post Conditions:** None  
 **Priority:** Medium
-## 3. Use Case Realizations
+## 3 Use Case Realizations
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/Use%20Case%20Realizations.png" alt="Use_Case_Realizations"><br>  
 ### 3.1 Brief Description of Figure  
 The figure shows the Clash of Honor with its information. The system we designed is shown in the diagram above. The system consists of 3 main topics and their sub-topics.
