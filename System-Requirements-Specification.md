@@ -86,13 +86,19 @@ Tutorial: Most of the turn-based RPG games start with game tutorials. Game tutor
 Singleplayer mode: The type of game in which players interact with NPC and play together and try to destroy each other.
 
 Countdown: The competition of player against both player and time forces player even more and leads the player to different strategies. This can improve the player mindset.
-### 2.4 Product Functions  
-Play Singleplayer: In the singleplayer mode, players set critical strategies for enemy.  
-Tutorial: Explains how the game is played.  
-Select Character Classes: Players create their strategies by choosing from different characters.  
-Sound On/Off: Game sounds can be turned off and on.  
-Credits: Every role in the production of the game.    
-Exit: Player can quit the game.  
+### 2.4 Product Functions<br>
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/Resim1.png"><br>  
+Play Singleplayer: In the singleplayer mode, players set critical strategies for enemy.<br>
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/Resim2.png"><br>
+Tutorial: Explains how the game is played.<br>
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/Resim3.png"><br>  
+Select Character Classes: Players create their strategies by choosing from different characters.<br>
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/Resim4.png"><br>  
+Sound On/Off: Game sounds can be turned off and on.<br>
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/Resim5.png"><br>  
+Credits: Every role in the production of the game.<br>
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/Resim6.png"><br>      
+Exit: Player can quit the game.<br>  
 ### 2.5 User Characteristics
 ### 2.6 Constraints  
 We are planning to get going our product on mobile devices compatible with Android and iOS. We aim to support Android 5.0+ and at least iOS 9. Singleplayer way works without internet.
