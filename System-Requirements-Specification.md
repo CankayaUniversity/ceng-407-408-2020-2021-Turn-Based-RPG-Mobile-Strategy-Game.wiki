@@ -86,8 +86,8 @@ Tutorial: Most of the turn-based RPG games start with game tutorials. Game tutor
 Singleplayer mode: The type of game in which players interact with NPC and play together and try to destroy each other.
 
 Countdown: The competition of player against both player and time forces player even more and leads the player to different strategies. This can improve the player mindset.
-### 2.4 Product Functions<br>
-<img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/SP.png" width="441" height="196"><br>  
+### 2.4 Product Functions<br> 
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/SP.png" width="241" height="96"><br>  
 Play Singleplayer: In the singleplayer mode, players set critical strategies for enemy.<br>
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/Resim2.png"><br>
 Tutorial: Explains how the game is played.<br>
