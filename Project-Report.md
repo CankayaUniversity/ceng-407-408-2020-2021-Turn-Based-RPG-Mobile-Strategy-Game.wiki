@@ -1,4 +1,5 @@
 # Project Report
+## [Click here to reach our project report!](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/CENG408_Clash_of_Honor_Final_Project_Report.pdf)
 ## Table of Contents
 1 LR  
 1.1 Introduction  
