@@ -82,14 +82,14 @@ Players will see “Single player”, “Options”, “Credits”, “Tutorial�
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/ClassDiagram.png" alt="Class_Diagram"><br>
 ### 2.3.2 Activity Diagram
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/Activity_Last.png" alt="Activity_Diagram"><br>
-Figure 2 shows how we created the game scenario as an activity diagram. The player enters the game, sees the character class selection screen. If the player tries to move to the next stage without selecting character classes, he/she sees the character class selection screen again. After the player has chosen the character classes, they must select the map.Then game starts.
+Figure 2 shows how we created the game scenario as an activity diagram. The player enters the game, sees the character class selection screen. If the player tries to move to the next stage without selecting character classes, he/she sees the character class selection screen again. After the player has chosen the character classes, he/she must select the map. Then game starts.
 ### 2.3.3 Play Menu  
 **Summary:** This game system is used by players. The players can select character classes and the map.  
 **Actor:** Player  
 **Precondition:** Player must launch the game  
   
 BASIC SEQUENCE:  
-1. The player clicks on the “Single player Mode” button.
+1. The player clicks on the “Singleplayer Mode” button.
 2. The player can choose character classes.
 3. The player can choose the map.
 4. The player can return to the game’s main menu before clicks the “Ready” button.  
@@ -98,7 +98,7 @@ BASIC SEQUENCE:
 **Post Conditions:** None  
 **Priority:** High
 ### 2.3.4 Options Menu  
-**Summary:** The player could take a break for 1-minute during the match. Then continue or exit the game. Also, the player can change sound settings.  
+**Summary:** The player can take a break for 1-minute during the match. Then continue or exit the game. Also, the player can change sound settings.  
 **Actor:** Player  
 **Preconditions:** The user must start the game
 1. The user can take a 1-minute break in the game by selecting the options menu.
