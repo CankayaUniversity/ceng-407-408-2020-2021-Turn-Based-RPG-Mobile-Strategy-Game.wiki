@@ -1,5 +1,4 @@
 # System Design Document
-## [Click here to download System Design Document](https://drive.google.com/file/d/1uVYE7rheYqS5luScRkCNTjTp4m5GfZbr/view?usp=sharing)
 ## Table of Contents
 1 Introduction  
 1.1 Scope  
