@@ -22,7 +22,7 @@
 &emsp;3.1.3 User  
 4 Environment
 ## 1 Introduction
-The Software Design Document contains instructions about how the software should be bodied. elaborations of the system contain some graphical demonstrations like class diagrams, use case models, etc. This document aims to conduct a scheme that can be with ease understood by any relevant user heading this paper.
+The Software Design Document contains instructions about how the software should be bodied. Elaborations of the system contain some graphical demonstrations like class diagrams, use case models, etc. This document aims to conduct a scheme that can be with ease understood by any relevant user heading this paper.
 ### 1.1 Scope  
 Sketched on the areas of map and objects in it,Clash of Honor aims to develop a computer game by Unity and Mixamo for graphics.In the Software Design Document, all constituents and planning of the system are clarified for each model. This documentation can be used as a guide for implementation.
 ### 1.2 Purpose  
@@ -68,9 +68,9 @@ The theme of Clash of Honor provides experience based on RPG games and some type
 </table>  
   
 ### 1.4 Motivation
-We are students in the senior year of the computer engineering department and we are interested in the game. As a crew, our aim in this project to make a turn-based RPG game. We intention to it run on smartphones and tablets. We also use unity and mixamo. We need to use C# programmingi language for unity.
+We are students in the senior year of the computer engineering department and we are interested in the game. As a crew, our aim in this project to make a turn-based RPG game. We intention to it run on smartphones and tablets. We also use unity and mixamo. We need to use C# programming language for unity.
 ### 1.5 Overview
-This part ensures to us that get knowledge regarding the substances of the rest of the document as follows: First, Part 1 acquaints us to get common information about The Software Design Document and grants information about how the software is bodied. secondly, Part 2 describes the problems and shows the elaborations of the construction of protection alongside class architecture. Thirdly, Part 3 symbolizes and clarifies the use-case diagram of the system that is designed with situations in the SRSi document. Finally, Part 4 provides information about how we do modeling and mentions which modeling we used.
+This part ensures to us that get knowledge regarding the substances of the rest of the document as follows: First, Part 1 acquaints us to get common information about The Software Design Document and grants information about how the software is bodied. Secondly, Part 2 describes the problems and shows the elaborations of the construction of protection alongside class architecture. Thirdly, Part 3 symbolizes and clarifies the use-case diagram of the system that is designed with situations in the SRS document. Finally, Part 4 provides information about how we do modeling and mentions which modeling we used.
 ## 2 Design Overview
 ### 2.1 System Design Approach  
 In our game project, we decided to use SCRUM to build a successful project plan. SCRUM is used to administrate complicated software processes. It ensures us to succeed in the aim with regular feedback and planning. In this sense, it has a need-oriented and elastic structure. Since it is shaped according to the needs of the game, it also provides us with structuring according to the feedback. Our communication and teamwork are important. In this way, we have online meetings every week, and with those meetings, we improve ourselves to get fewer errors and more efficiency from our project. Thus, it motivates our project team to make continuous improvements by resolving the problems that arise.
@@ -81,8 +81,8 @@ Players will see “Single player”, “Options”, “Credits”, “Tutorial�
 ### 2.3.1 Class Diagram
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/ClassDiagram.png" alt="Class_Diagram"><br>
 ### 2.3.2 Activity Diagram
-Figure 2 shows how we created the game scenario as an activity diagram. The player enters the game, sees the character class selection screen. If the player tries to move to the next stage without selecting character classes, he/she sees the character class selection screen again. After the player has chosen the character classes, they must select the map.Then game starts.
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/Activity_Last.png" alt="Activity_Diagram"><br>
+Figure 2 shows how we created the game scenario as an activity diagram. The player enters the game, sees the character class selection screen. If the player tries to move to the next stage without selecting character classes, he/she sees the character class selection screen again. After the player has chosen the character classes, they must select the map.Then game starts.
 ### 2.3.3 Play Menu  
 **Summary:** This game system is used by players. The players can select character classes and the map.  
 **Actor:** Player  
@@ -116,7 +116,7 @@ The figure shows the Clash of Honor with its information. The system we designed
 #### 3.1.1 Graphical User Interface (GUI)  
 GUI module shows the common design of the system. It controls and manages the interaction of users. Main Menu is only one sub-module of the system. Main Menu has five submodules. These are iPlay single player, options, iQuit, Tutorial, and Credits. iPlay single player model has an elections module. That has some submodules. These are Select Map, Select Characters. Finally, the Main Menu guides the user in the system.
 #### 3.1.2 Data Source   
-The data source module includes the data that the system receives from servers to use in the system. This has Clash of Honor Data.
+The data source module includes the data that the system receives from server to use in the system. This has Clash of Honor Data.
 #### 3.1.3 User  
 The user module is listed according to what the user can do. Users could get information regarding the game and the system.
 ## 4 Environment  
