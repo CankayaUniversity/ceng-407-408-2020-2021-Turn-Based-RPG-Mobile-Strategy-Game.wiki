@@ -100,6 +100,7 @@ Credits: Every role in the production of the game.<br>
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/Resim6.png"><br>      
 Exit: Player can quit the game.<br>  
 ### 2.5 User Characteristics
+The player must be acquainted with iOS, and Android platforms. Players also ought to comprehend to recognize English.
 ### 2.6 Constraints  
 We are planning to get going our product on mobile devices compatible with Android and iOS. We aim to support Android 5.0+ and at least iOS 9. Singleplayer way works without internet.
 ### 2.7 Assumptions and Dependencies  
