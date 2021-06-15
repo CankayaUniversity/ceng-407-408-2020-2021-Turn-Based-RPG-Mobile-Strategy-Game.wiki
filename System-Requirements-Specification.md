@@ -50,7 +50,7 @@ Clash of Honor is a turn-based RPG mobile strategy game available on Android and
 </tr>
 <tr>
 <td>Unity 3D</td>
-<td>A cross-platform game engine developed by Unity Technologies.</td>
+<td>A game engine developed by Unity Technologies.</td>
 </tr>
 <tr>
 <td>Singleplayer</td>
