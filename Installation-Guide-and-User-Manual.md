@@ -1,4 +1,4 @@
-# APPENDIX A: Installation Guide
+# Installation Guide
 ### 1. Requirements
 * 
 * 
@@ -7,9 +7,9 @@
 *
 *
 *
-# Appendix B: User Manual
+# User Manual
 Main Menu
-* Single player button:
+* Singleplayer button:
 * Tutorial:
 * Select Character Classes:
 * Sound On/Off:
