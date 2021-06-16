@@ -35,6 +35,7 @@ Provide players with information as they needed.
 ### Buttons
 ## Select Character Classes
 The player must choose their own character between different character classes.
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/GuidePictures/CharacterSelect.png" alt="Character Select"/>
 ### Buttons
 ## Sound On/Off
 This button is made for open/close the sound.
