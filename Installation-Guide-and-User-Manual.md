@@ -23,9 +23,9 @@ chosen the character classes, he/she must select the map. Then game starts.<br>
 Player has chosen the character classes, he/she must select the map. Then game starts.
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/GuidePictures/WarArea.png" alt="War Arena"/>
 ### Movement Buttons
-* **Move Button: Characters change positions on the map for battle.
-* **Attack Button: Characters attack to opponent to win.
-* **Defence Button: Characters goes into defender mode.
+* **Move Button**: Characters change positions on the map for battle.
+* **Attack Button**: Characters attack to opponent to win.
+* **Defence Button**: Characters goes into defender mode.
 ## Map Select
 When player selects the map,game starts.
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/GuidePictures/MapSelect.png" alt="Map Select"/>
