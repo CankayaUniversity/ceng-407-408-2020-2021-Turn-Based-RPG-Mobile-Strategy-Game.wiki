@@ -13,12 +13,12 @@ The player enters the
 game, sees the character class selection screen. If the player tries to move to the next stage without 
 selecting character classes, he sees the character class selection screen again. After the player has 
 chosen the character classes, he/she must select the map. Then game starts.
-* Singleplayer button:Continue to play the game.
-* Tutorial:Provide players with information as they needed.
+* Singleplayer button: Continue to play the game.
+* Tutorial: Provide players with information as they needed.
 * Select Character Classes:
-* Sound On/Off:Sound On/Off
-* Credits: Every role in the production of the game.
-* Exit:Exit from the game.
+* Sound On/Off: Player can turn sound On/Off
+* Credits: Developers in the production of the game.
+* Exit: Exit from the game.
 ## Single Player Mode
 Player has chosen the character classes, he/she must select the map. Then game starts.
 ### Movement Buttons
