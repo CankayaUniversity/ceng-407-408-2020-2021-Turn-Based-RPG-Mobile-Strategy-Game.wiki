@@ -26,6 +26,7 @@ Player has chosen the character classes, he/she must select the map. Then game s
 * **Move Button**: Characters change positions on the map for battle.
 * **Attack Button**: Characters attack to opponent to win.
 * **Defence Button**: Characters goes into defender mode.
+* **(-> Button**: Return to the game.
 
 ## Map Select
 When player selects the map,game starts.
@@ -33,7 +34,6 @@ When player selects the map,game starts.
 ### Buttons
 * **Map 1 Button**: First map opens in the screen.
 * **Map 2 Button**: Second map opens in the screen.
-* **(-> Button**: Return to the game.
 
 ## Tutorial
 Provide players with information as they needed.
