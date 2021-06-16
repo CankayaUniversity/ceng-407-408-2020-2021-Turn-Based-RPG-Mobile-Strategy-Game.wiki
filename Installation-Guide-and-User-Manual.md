@@ -23,15 +23,15 @@ chosen the character classes, he/she must select the map. Then game starts.<br>
 Player has chosen the character classes, he/she must select the map. Then game starts.
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/GuidePictures/WarArea.png" alt="War Arena"/>
 ### Movement Buttons
-* Move Button:Characters change positions on the map for battle.
-* Attack Button:Characters attack to opponent to win.
-* Defence Button:Characters goes into defender mode.
+* ### Move Button:Characters change positions on the map for battle.
+* ### Attack Button:Characters attack to opponent to win.
+* ### Defence Button:Characters goes into defender mode.
 ## Map Select
 When player selects the map,game starts.
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/GuidePictures/MapSelect.png" alt="Map Select"/>
 ### Buttons
-* Map 1 Button:First map opens in the screen.
-* Map 2 Button:Second map opens in the screen.
+* ### Map 1 Button:First map opens in the screen.
+* ### Map 2 Button:Second map opens in the screen.
 
 ## Tutorial
 Provide players with information as they needed.
@@ -40,12 +40,12 @@ Provide players with information as they needed.
 The player must choose their own character between different character classes.
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/GuidePictures/CharacterSelect.png" alt="Character Select"/>
 ### Buttons
-* Supporter Button:Support character type can be selected.
-* Goblin Button:Goblin character type can be selected.
-* Assasin Button:Assasin character type can be selected.
-* Hawkeye Button:Hawkeye character type can be selected.
-* Healer Button:Healer character type can be selected.
-* **** Paladin Button: Paladin character type can be selected.
+* ### Supporter Button:Support character type can be selected.
+* ### Goblin Button:Goblin character type can be selected.
+* ### Assasin Button:Assasin character type can be selected.
+* ### Hawkeye Button:Hawkeye character type can be selected.
+* ### Healer Button:Healer character type can be selected.
+* ### Paladin Button: Paladin character type can be selected.
 * ### Mutant Button:Mutant character type can be selected.
 * ### Witch Button:Witch character type can be selected.
 
