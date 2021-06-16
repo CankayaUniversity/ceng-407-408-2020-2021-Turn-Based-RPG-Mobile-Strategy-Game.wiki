@@ -15,23 +15,23 @@ selecting character classes, he sees the character class selection screen again.
 chosen the character classes, he/she must select the map. Then game starts.<br>
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/GuidePictures/MainMenu.png" alt="Main Menu"/>
 * **Play Button**: Start to play the game.
-* ### Tutorial: Provide players with information as they needed.
-* ### Options: Player can see settings.
-* ### Credits: Developers in the production of the game.
-* ### Exit: Exit from the game.
+* **Tutorial**: Provide players with information as they needed.
+* **Options**: Player can see settings.
+* **Credits**: Developers in the production of the game.
+* **Exit**: Exit from the game.
 ## Single Player - Play Mode
 Player has chosen the character classes, he/she must select the map. Then game starts.
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/GuidePictures/WarArea.png" alt="War Arena"/>
 ### Movement Buttons
-* ### Move Button:Characters change positions on the map for battle.
-* ### Attack Button:Characters attack to opponent to win.
-* ### Defence Button:Characters goes into defender mode.
+* **Move Button: Characters change positions on the map for battle.
+* **Attack Button: Characters attack to opponent to win.
+* **Defence Button: Characters goes into defender mode.
 ## Map Select
 When player selects the map,game starts.
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/GuidePictures/MapSelect.png" alt="Map Select"/>
 ### Buttons
-* ### Map 1 Button:First map opens in the screen.
-* ### Map 2 Button:Second map opens in the screen.
+* **Map 1 Button**: First map opens in the screen.
+* **Map 2 Button**: Second map opens in the screen.
 
 ## Tutorial
 Provide players with information as they needed.
@@ -40,31 +40,31 @@ Provide players with information as they needed.
 The player must choose their own character between different character classes.
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/GuidePictures/CharacterSelect.png" alt="Character Select"/>
 ### Buttons
-* ### Supporter Button:Support character type can be selected.
-* ### Goblin Button:Goblin character type can be selected.
-* ### Assasin Button:Assasin character type can be selected.
-* ### Hawkeye Button:Hawkeye character type can be selected.
-* ### Healer Button:Healer character type can be selected.
-* ### Paladin Button: Paladin character type can be selected.
-* ### Mutant Button:Mutant character type can be selected.
-* ### Witch Button:Witch character type can be selected.
+* **Supporter Button**: Support character type can be selected.
+* **Goblin Button**: Goblin character type can be selected.
+* **Assasin Button**: Assasin character type can be selected.
+* **Hawkeye Button**: Hawkeye character type can be selected.
+* **Healer Button**: Healer character type can be selected.
+* **Paladin Button**: Paladin character type can be selected.
+* **Mutant Button**: Mutant character type can be selected.
+* **Witch Button**: Witch character type can be selected.
 
 ## Options Menu
 This button is made for change the sound to on/off position.
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/GuidePictures/Options.png" alt="Options"/>
 ### Buttons
-* ### Settings Button:Game settings can be seen in the screen.
-* ### Sound On/Off Button:To open/close the sound.
-* ### Back Button:Back to main menu.
+* **Settings Button**: Game settings can be seen in the screen.
+* **Sound On/Off Button**: To open/close the sound.
+* **Back Button**: Return to main menu.
 ## In Game Options Menu
 This button is made for to reach in game menu and pause the game.
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/GuidePictures/InGameMenu.png" alt="In Game Menu"/>
 ### Buttons
-* ### Resume Button:The game continues where it left off.
-* ### Sound On Button:Sound open.
-* ### Sound Off Button:Sound close.
-* ### Return to main menu Button:Quit from the game.
-* ### (-> Button:Return to the game.
+* **Resume Button**: The game continues where it left off.
+* **Sound On Button**: Sound open.
+* **Sound Off Button**: Sound close.
+* **Return to Main Menu Button**: Quit from the game.
+* **(-> Button**: Return to the game.
 
 
 
