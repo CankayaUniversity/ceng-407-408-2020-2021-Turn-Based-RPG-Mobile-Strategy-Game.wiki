@@ -2,7 +2,6 @@
 ## [Click here to reach our project report!](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/CENG408_Clash_of_Honor_Final_Project_Report.pdf)
 ## Table of Contents
 1 LR  
-****Abstract****
 1.1 Introduction  
 1.2 Game Engines  
 1.3 Choosing The Right Game Engine  
