@@ -1,11 +1,11 @@
 # Installation Guide
 ### 1. Requirements
-*  The current OS must be 9 at least for the Apple environments for Android must be 
+*  The current iOS must be 9 at least for the Apple environments for Android must be 
 5 at least.
 * They will be developed in 64-bit CPU architecture.
 * The many devices on the market can run the game.
 ### 2.Necessary Game Files
- * Install the Clash of Honor in the OS/Android Platform
+ * Install the Clash of Honor in the iOS/Android Platform
  * Run/Play the game.
 # User Manual
 ### Main Menu
