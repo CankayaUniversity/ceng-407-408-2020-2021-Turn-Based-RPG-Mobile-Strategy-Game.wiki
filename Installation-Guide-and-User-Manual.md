@@ -43,7 +43,7 @@ This button is made for change the sound to on/off position.
 ### Buttons
 ## In Game Options Menu
 This button is made for to reach in game menu and pause the game.
-<img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/GuidePictures/InGameMenu.png" alt="Options"/>
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/GuidePictures/InGameMenu.png" alt="In Game Menu"/>
 ### Buttons
 
 
