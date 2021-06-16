@@ -22,7 +22,7 @@ chosen the character classes, he/she must select the map. Then game starts.<br>
 * Exit: Exit from the game.
 ## Single Player Mode
 Player has chosen the character classes, he/she must select the map. Then game starts.
-<img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/GuidePictures/WarArena.png" alt="War Arena"/>
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/GuidePictures/WarArea.png" alt="War Arena"/>
 ### Movement Buttons
 
 
