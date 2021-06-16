@@ -64,7 +64,7 @@ This button is made for to reach in game menu and pause the game.
 * ### Sound On Button:Sound open.
 * ### Sound Off Button:Sound close.
 * ### Return to main menu Button:Quit from the game.
-
+* ### (-> Button:Return to the game.
 
 
 
