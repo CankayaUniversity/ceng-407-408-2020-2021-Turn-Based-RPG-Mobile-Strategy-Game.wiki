@@ -3,7 +3,6 @@
 ## Table of Contents
 1 LR  
 Abstract
- 
 1.1 Introduction  
 1.2 Game Engines  
 1.3 Choosing The Right Game Engine  
