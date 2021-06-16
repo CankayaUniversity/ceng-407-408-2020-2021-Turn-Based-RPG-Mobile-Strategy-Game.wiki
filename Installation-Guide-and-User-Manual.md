@@ -26,12 +26,14 @@ Player has chosen the character classes, he/she must select the map. Then game s
 * **Move Button**: Characters change positions on the map for battle.
 * **Attack Button**: Characters attack to opponent to win.
 * **Defence Button**: Characters goes into defender mode.
+
 ## Map Select
 When player selects the map,game starts.
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/GuidePictures/MapSelect.png" alt="Map Select"/>
 ### Buttons
 * **Map 1 Button**: First map opens in the screen.
 * **Map 2 Button**: Second map opens in the screen.
+* **(-> Button**: Return to the game.
 
 ## Tutorial
 Provide players with information as they needed.
@@ -64,7 +66,6 @@ This button is made for to reach in game menu and pause the game.
 * **Sound On Button**: Sound open.
 * **Sound Off Button**: Sound close.
 * **Return to Main Menu Button**: Quit from the game.
-* **(-> Button**: Return to the game.
 
 
 
