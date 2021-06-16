@@ -27,7 +27,7 @@ Player has chosen the character classes, he/she must select the map. Then game s
 
 
 ## Map Select
-When players select map,game starts.
+When player selects the map,game starts.
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/GuidePictures/MapSelect.png" alt="Map Select"/>
 ### Buttons.
 
