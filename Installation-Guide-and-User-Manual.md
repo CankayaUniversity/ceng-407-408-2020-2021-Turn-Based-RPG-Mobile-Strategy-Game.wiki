@@ -45,9 +45,9 @@ The player must choose their own character between different character classes.
 * Assasin Button:Assasin character type can be selected.
 * Hawkeye Button:Hawkeye character type can be selected.
 * Healer Button:Healer character type can be selected.
-* Paladin Button:Paladin character type can be selected.
-* Mutant Button:Mutant character type can be selected.
-* Witch Button:Witch character type can be selected.
+* ****Paladin Button:Paladin character type can be selected.
+* ### Mutant Button:Mutant character type can be selected.
+* ### Witch Button:Witch character type can be selected.
 
 ## Options Menu
 This button is made for change the sound to on/off position.
