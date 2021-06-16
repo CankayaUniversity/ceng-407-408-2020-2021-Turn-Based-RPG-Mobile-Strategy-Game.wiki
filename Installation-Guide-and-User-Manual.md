@@ -16,8 +16,7 @@ chosen the character classes, he/she must select the map. Then game starts.<br>
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/GuidePictures/MainMenu.png" alt="Main Menu"/>
 * Play button: Start to play the game.
 * Tutorial: Provide players with information as they needed.
-* Select Character Classes:
-* Sound On/Off: Player can turn sound On/Off
+* Options: Player can see settings.
 * Credits: Developers in the production of the game.
 * Exit: Exit from the game.
 ## Single Player Mode
