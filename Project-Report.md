@@ -2,7 +2,7 @@
 ## [Click here to reach our project report!](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/CENG408_Clash_of_Honor_Final_Project_Report.pdf)
 ## Table of Contents
 1 LR  
-### Abstract
+Abstract
 1.1 Introduction  
 1.2 Game Engines  
 1.3 Choosing The Right Game Engine  
@@ -55,6 +55,19 @@
 &emsp;3.4.4 User  
 3.5 Environment  
 ## 1 Literature Review
+### Abstract
+Nowadays, it is the truth that video games are the best of one beloved merriment industries in the 
+world. Even though video games are frequently acted by the kids and youth, there are many other 
+aged people who also play those games. Moreover, video games progressively becoming even as 
+a part of our acculturate. Today’s kids and human beings are laying their time on technological 
+devices by playing video games. This examination is planned as an entrance to present thought as 
+regards turn-based RPG strategy style video games’ role. In this literature appearance, we study, 
+wrangle, and write down concerning turn-based RPG strategy games, Singleplayer gaming, 
+computer networks, algorithms, data structures, etc. This literature has a look at also goals to inform
+you about computer games, game engines, turn-based RPG strategy games.
+Key Words: Video Games, RPG, Strategy, Mobile and PC Games, Game Engines, Unity, Blender,
+Singleplayer Gaming, Game Server, Effects, Animations, UI/UX, Sounds FXs, Controllers, Assets, 
+C# Language, etc.
 ### 1.1 Introduction  
 The turn-based strategy game is a strategy game that players play in turn (usually a sort of war game, especially a strategic-level war game). Before computer games came out, people were able to play turn-based games such as chess and checkers on board. This trend continued with games such as battleship and monopoly after computer games came out, and these games are now being played on computers. This is different from real-time strategy in which all players play at the same time, just like chess, players can think for a certain amount of time before making their moves. While turn-based games prefer more strategic and transparent play, it can be a bit boring for players who are used to action-oriented games. The moves made in turn-based games can cause trade-offs and thus the game can go to different stages.  
 ### 1.2 Game Engines  
