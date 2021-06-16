@@ -29,7 +29,7 @@ Player has chosen the character classes, he/she must select the map. Then game s
 * **(-> Button**: Return to the game.
 
 ## Map Select
-When player selects the map,game starts.
+When player selects the map, game starts.
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/GuidePictures/MapSelect.png" alt="Map Select"/>
 ### Buttons
 * **Map 1 Button**: First map opens in the screen.
