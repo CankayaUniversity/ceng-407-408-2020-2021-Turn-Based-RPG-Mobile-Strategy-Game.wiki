@@ -23,12 +23,15 @@ chosen the character classes, he/she must select the map. Then game starts.<br>
 Player has chosen the character classes, he/she must select the map. Then game starts.
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/GuidePictures/WarArea.png" alt="War Arena"/>
 ### Movement Buttons
-
-
+* Move button:Characters change positions on the map for battle.
+* Attack button:Characters attack to opponent to win.
+* Defence button:Characters goes into defender mode.
 ## Map Select
 When player selects the map,game starts.
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/GuidePictures/MapSelect.png" alt="Map Select"/>
-### Buttons.
+### Buttons
+* Map 1 button:First map opens in the screen.
+* Map 2 button:Second map opens in the screen.
 
 ## Tutorial
 Provide players with information as they needed.
@@ -37,14 +40,31 @@ Provide players with information as they needed.
 The player must choose their own character between different character classes.
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/GuidePictures/CharacterSelect.png" alt="Character Select"/>
 ### Buttons
+Supporter button:Support character type can be selected.
+Goblin button:Goblin character type can be selected.
+Assasin button:Assasin character type can be selected.
+Hawkeye button:Hawkeye character type can be selected.
+Healer button:Healer character type can be selected.
+Paladin button:Paladin character type can be selected.
+Mutant button:Mutant character type can be selected.
+Witch button:Witch character type can be selected.
+
 ## Options Menu
 This button is made for change the sound to on/off position.
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/GuidePictures/Options.png" alt="Options"/>
 ### Buttons
+Settings button:Game settings can be seen in the screen.
+Sound On/Off button:To open/close the sound.
+Back button:Back to main menu.
 ## In Game Options Menu
 This button is made for to reach in game menu and pause the game.
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/GuidePictures/InGameMenu.png" alt="In Game Menu"/>
 ### Buttons
+Resume button:The game continues where it left off.
+Sound on button:Sound open.
+Sound off button:Sound close.
+Return to main menu button:Quit from the game.
+
 
 
 
