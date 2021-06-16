@@ -14,11 +14,11 @@ game, sees the character class selection screen. If the player tries to move to 
 selecting character classes, he sees the character class selection screen again. After the player has 
 chosen the character classes, he/she must select the map. Then game starts.<br>
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/GuidePictures/MainMenu.png" alt="Main Menu"/>
-* Play Button: Start to play the game.
-* Tutorial: Provide players with information as they needed.
-* Options: Player can see settings.
-* Credits: Developers in the production of the game.
-* Exit: Exit from the game.
+* ### Play Button: Start to play the game.
+* ### Tutorial: Provide players with information as they needed.
+* ### Options: Player can see settings.
+* ### Credits: Developers in the production of the game.
+* ### Exit: Exit from the game.
 ## Single Player - Play Mode
 Player has chosen the character classes, he/she must select the map. Then game starts.
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/GuidePictures/WarArea.png" alt="War Arena"/>
