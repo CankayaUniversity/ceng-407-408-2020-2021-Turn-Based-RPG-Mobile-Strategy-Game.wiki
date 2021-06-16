@@ -5,8 +5,8 @@
 * They will be developed in 64-bit CPU architecture.
 * The many devices on the market can run the game.
 ### 2.Necessary Game Files
-###  Install the Clash of Honor in the OS/Android Platform
-### Run/Play the game.
+ * Install the Clash of Honor in the OS/Android Platform
+ * Run/Play the game.
 # User Manual
 ### Main Menu
 The player enters the 
