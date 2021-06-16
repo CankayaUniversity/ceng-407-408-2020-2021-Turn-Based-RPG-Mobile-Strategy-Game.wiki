@@ -53,17 +53,17 @@ The player must choose their own character between different character classes.
 This button is made for change the sound to on/off position.
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/GuidePictures/Options.png" alt="Options"/>
 ### Buttons
-* Settings Button:Game settings can be seen in the screen.
-* Sound On/Off Button:To open/close the sound.
-* Back Button:Back to main menu.
+* ### Settings Button:Game settings can be seen in the screen.
+* ### Sound On/Off Button:To open/close the sound.
+* ### Back Button:Back to main menu.
 ## In Game Options Menu
 This button is made for to reach in game menu and pause the game.
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/GuidePictures/InGameMenu.png" alt="In Game Menu"/>
 ### Buttons
-* Resume Button:The game continues where it left off.
-* Sound on Button:Sound open.
-* Sound off Button:Sound close.
-* Return to main menu Button:Quit from the game.
+* ### Resume Button:The game continues where it left off.
+* ### Sound On Button:Sound open.
+* ### Sound Off Button:Sound close.
+* ### Return to main menu Button:Quit from the game.
 
 
 
