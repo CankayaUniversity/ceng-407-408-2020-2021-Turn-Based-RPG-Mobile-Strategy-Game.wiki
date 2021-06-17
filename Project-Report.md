@@ -351,7 +351,7 @@ game.
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/ClassDiagram.png" alt="Class_Diagram"><br>
 #### 3.2.3.2 Activity Diagram
 <img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/Activity_Last.png" alt="Activity_Diagram"><br>
-Figure 2 shows how we created the game scenario as an activity diagram. The player enters the 
+Figure shows how we created the game scenario as an activity diagram. The player enters the 
 game, sees the character class selection screen. If the player tries to move to the next stage without 
 selecting character classes, he sees the character class selection screen again. After the player has 
 chosen the character classes, he/she must select the map. Then game starts.
