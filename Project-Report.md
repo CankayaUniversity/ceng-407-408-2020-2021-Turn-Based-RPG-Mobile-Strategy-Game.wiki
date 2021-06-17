@@ -405,4 +405,6 @@ characters and their animations from Mixamo. We will use Particle System that is
 tool for creating effects to increase the feeling of gameplay. We will also get the environment 
 designs from the asset store. These ready-made models we will buy will speed up our development 
 of the project. The most important details when choosing these models are that the game is suitable 
-for the era and high poly.
+for the era and high poly.<br>
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/characters.jpg" alt="Character"><img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/map2.png" alt="Map2"><br>
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/ChessBoardMAP.jpg" alt="Map2"><br>
