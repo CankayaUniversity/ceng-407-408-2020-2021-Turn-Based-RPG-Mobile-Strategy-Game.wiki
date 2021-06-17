@@ -211,12 +211,18 @@ to destroy each other.
 Countdown: The competition of player against both player and time forces player even more and 
 leads the player to different strategies. This can improve the player mindset.
 #### 2.2.4 Product Functions  
-Play Singleplayer:  In the singleplayer mode, players set critical strategies for each other. 
-Tutorial: Explains how the game is played.  
-Select Character Classes: Players create their strategies by choosing from different characters.  
-Sound On/Off: Game sounds can be turned off and on.  
-Credits: Every role in the production of the game.    
-Exit: Player can quit the game.  
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/Resim1.png" width="253" height="126"><br>  
+Play Singleplayer: In the singleplayer mode, players set critical strategies for enemy.<br>
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/Resim2.png"><br>
+Tutorial: Explains how the game is played.<br>
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/Resim3.png"><br>  
+Select Character Classes: Players create their strategies by choosing from different characters.<br>
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/Resim4.png"><br>  
+Sound On/Off: Game sounds can be turned off and on.<br>
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/Resim5.png"><br>  
+Credits: Every role in the production of the game.<br>
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/Resim6.png"><br>      
+Exit: Player can quit the game.<br>  
 #### 2.2.5 User Characteristics
 The player must be acquainted with iOS, and Android platforms. Players also ought to comprehend 
 to recognize English.
