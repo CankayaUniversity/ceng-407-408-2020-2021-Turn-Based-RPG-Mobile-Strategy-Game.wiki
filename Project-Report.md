@@ -348,7 +348,9 @@ Our game will be developed with Unity. Our game will be released on Android, iOS
 Players will see “Single player”, “Options”, “Credits”, “Tutorial”, “Scoreboard” operations in the 
 game.
 #### 3.2.3.1 Class Diagram
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/ClassDiagram.png" alt="Class_Diagram"><br>
 #### 3.2.3.2 Activity Diagram
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/Activity_Last.png" alt="Activity_Diagram"><br>
 Figure 2 shows how we created the game scenario as an activity diagram. The player enters the 
 game, sees the character class selection screen. If the player tries to move to the next stage without 
 selecting character classes, he sees the character class selection screen again. After the player has 
@@ -380,7 +382,8 @@ game. Also, the player can change sound settings
 -None.  
 **Post Conditions:** None  
 **Priority:** Medium
-## Use Case Realizations  
+## Use Case Realizations 
+<img src="https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Turn-Based-RPG-Mobile-Strategy-Game/blob/main/Use%20Case%20Realizations.png" alt="Use_Case_Realizations"><br>   
 #### 3.3.1 Brief Description of Figure  
 The figure shows the Clash of Honor with its information. The system we designed is shown in the 
 diagram above. The system consists of 3 main topics and their sub-topics.
