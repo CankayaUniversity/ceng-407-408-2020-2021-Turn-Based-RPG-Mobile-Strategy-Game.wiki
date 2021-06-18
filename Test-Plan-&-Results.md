@@ -51,22 +51,30 @@
 &emsp;8.1.6.1 Subfeatures to be tested  
 &emsp;8.1.6.2 Test Cases  
 9. Detailed Test  
-9.1 GUI.SP_BTN  
-9.2 GUI.SCC_BTN  
-9.3 GUI.SLMAP_BTN  
-9.4 GUI.RDY_BTN  
-9.5 GUI.TUT_BTN  
-9.6 GUI.EXT_BTN  
-9.7 GUI.P_BTN  
-9.8 GUI.CNT_BTN  
-9.9 GUI.SLMAP_BTN  
-9.10 GUI.CR_BTN  
-9.11 GUI.OPT_BTN  
+9.1 GUI.PLY_BTN  
+9.2 GUI.SUP_BTN  
+9.3 GUI.GBLN_BTN  
+9.4 GUI.ASS_BTN 
+9.5 GUI.HAW_BTN 
+9.6 GUI.HEAL_BTN 
+9.7 GUI.PAL_BTN 
+9.8 GUI.MUT_BTN  
+9.9 GUI.WITCH_BTN
+9.10 GUI.MAP1_BTN  
+9.11 GUI.MAP2_BTN  
 9.12 GUI.SB_BTN  
-9.13 SPM.EXM.01  
-9.14 SPM.EXM.02  
-9.15 SPM.EXM.03  
-9.16 SPM.EXM.04  
+9.13 GUI.TUT_BTN  
+9.14 GUI.EXT_BTN  
+9.15 GUI.MOF_BTN 
+9.16 GUI.CR_BTN 
+9.17 GUI. OPT_BTN 
+9.18 GUI.SB _BTN
+9.19 SPM.RES_BTN
+9.20 SPM.RMM_BTN  
+9.21 SPM.MOVE_BTN  
+9.22 SPM.ATTCK_BTN  
+9.23 SPM.DEF_BTN  
+9.24 SPM.SB_BTN  
 10. References
 ## 1. Test Plan Identifier
 Ceng408.TP.2021
@@ -82,9 +90,9 @@ Ceng408.TP.2021
 </thead>
 <tbody>
 <tr>
-<td>1.0</td>
-<td>First Version</td>
-<td>April 2021</td>
+<td>1.1</td>
+<td>Second Version</td>
+<td>June 2021</td>
 </tr>
 </tbody>
 </table>
