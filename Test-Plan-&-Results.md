@@ -18,7 +18,7 @@
 8. Test Design Specifications  
 8.1 Graphical User Interface (GUI)  
 &nbsp;8.1.1 Subfeatures To Be Tested for User   
-&emsp;8.1.1.1 Play (GUI.PLY_BTN)   
+*&emsp;8.1.1.1 Play (GUI.PLY_BTN)   
 &emsp;8.1.1.2 Supporter (GUI.SUP_BTN)  
 &emsp;8.1.1.3 Goblin(GUI.GBLN_BTN)  
 &emsp;8.1.1.4 Assasin(GUI.ASS_BTN) 
