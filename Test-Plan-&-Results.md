@@ -493,7 +493,7 @@ Cleanup	:	Exit.
 
 ### 9.6 GUI.HEAL_BTN
 TC ID	:	.GUI.HEAL_BTN<br>
-Purpose	:	Select “GOBLIN” button.<br>
+Purpose	:	Select “HEALER” button.<br>
 Requirements	:	1.1.1<br>
 Priority	:	Medium<br>
 Category	:	Acceptance<br>
@@ -539,29 +539,29 @@ Setup	:	The similation need install.<br>
 Procedure	:	[A01] Select “Play” button from main menu.[A02]Select “WITCH” button. [V01]Character will be displayed .<br>
 Cleanup	:	Exit.
 
-### 9.5 GUI.TUT_BTN
-TC ID	:	GUI.TUT_BTN<br>
-Purpose	:	Select “Tutorial” button.<br>
+### 9.10 GUI.RDY_BTN
+TC ID	:	GUI.RDY_BTN<br>
+Purpose	:	Select “Ready” button.<br>
 Requirements	:	1.1.1<br>
 Priority	:	High<br>
 Category :	Acceptance<br>
 Est. Time Needed : 1 minutes<br>
 Dependency	:	The similation is executed.<br>
 Setup	:	The similation need install.<br>
-Procedure	:	[A01] 	Select “Tutorial” button in the Main Menu.<br>
-[V01]  Players will see how to play Clash of Honor.<br>
+Procedure	:	[A01] Select “PLAY” button from main menu.<br>
+[A02] Select character types.<br>[A03]Select “Ready” button.<br>
 Cleanup	:	Exit.
 
-### 9.6 GUI.EXT_BTN
-TC ID	:	GUI.EXT_BTN<br>
-Purpose	:	Select “Exit” button.<br>
+### 9.6 GUI.MAP1_BTN
+TC ID	:	GUI.MAP1_BTN<br>
+Purpose	:	Select “MAP1” button.<br>
 Requirements	:	1.1.1<br>
 Priority	:	High<br>
 Category	:	Acceptance<br>
 Est. Time Needed	:	4 minutes<br>
 Dependency	:	The similation is executed.<br>
 Setup	:	The similation need install.<br>
-Procedure	:	[A01] 	Select “Exit” button in Main Menu. [V01] Game will close. [A02] Select “Exit” button in Game Mode. [VO2] Game will close.<br>
+Procedure	:	[A01] Select “PLAY” button from main menu.<br> [A02] Select character types<br> [A03] Select “Ready” button.<br>[A04]Select “MAP 1” button. <br>[VO1]Game starts. <br>
 Cleanup	:	Exit.
 
 ### 9.7 GUI.P_BTN
