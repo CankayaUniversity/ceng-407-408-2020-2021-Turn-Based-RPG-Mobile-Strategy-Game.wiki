@@ -138,6 +138,10 @@ Test plan, test cases and test design features will be reached in that document.
 <td>IEE</td>
 <td>Institute of Engineers and Everyone Else</td>
 </tr>
+<tr>
+<td>(-></td>
+<td>Resume button</td>
+</tr>
 </tbody>
 </table>
 
