@@ -347,7 +347,7 @@ There is no subfeatures to be tested for Item Pass/Fail Criteria.
 <tr>
 <td>GUI.TUT_BTN</td>
 <td>1.1.1</td>
-<td>High</td>
+<td>Medium</td>
 <td> Player selects the Tutorial button and learn about gameplay.</td>
 </tr>
 <tr>
@@ -359,13 +359,13 @@ There is no subfeatures to be tested for Item Pass/Fail Criteria.
 <tr>
 <td>GUI.MOF_BTN</td>
 <td>1.1.1</td>
-<td>High</td>
+<td>Medium</td>
 <td> Player can close/open the sound.</td>
 </tr>
 <tr>
 <td>GUI.CR_BTN</td>
 <td>1.1.1</td>
-<td>High</td>
+<td>Medium</td>
 <td> Player can see every role in the production of the game.</td>
 </tr>
 <tr>
@@ -392,28 +392,40 @@ There is no subfeatures to be tested for Item Pass/Fail Criteria.
 </thead>
 <tbody>
 <tr>
-<td>SPM.EXM.01</td>
+<td>SPM.RES_BTN </td>
 <td>1.1.1</td>
 <td>High</td>
-<td>Click onto an enemy for looking enemy's info which is on the map.</td>
+<td>Player can continue game with selecting Resume button.</td>
 </tr>
 <tr>
-<td>SPM.EXM.02</td>
+<td>SPM.RMM_BTN</td>
 <td>1.1.1</td>
 <td>High</td>
-<td>Click onto the character for moving to on the map. (1 square move into left, right, up, or down in each time)</td>
+<td>Player can return to Main Menu.</td>
 </tr>
 <tr>
-<td>SPM.EXM.03</td>
+<td>SPM.MOVE_BTN</td>
 <td>1.1.1</td>
 <td>High</td>
-<td>Click onto an enemy for looking enemy's info which is on the map.</td>
+<td>Characters change positions on the map for battle.</td>
 </tr>
 <tr>
-<td>SPM.EXM.04</td>
+<td>SPM.ATTCK_BTN</td>
 <td>1.1.1</td>
 <td>High</td>
-<td>Dropping character into free space on the map.</td>
+<td>Characters attack to opponent to win.</td>
+</tr>
+<tr>
+<td>SPM.DEF_BTN</td>
+<td>1.1.1</td>
+<td>High</td>
+<td>Characters goes into defender mode.</td>
+</tr>
+<tr>
+<td>SPM.SB_BTN</td>
+<td>1.1.1</td>
+<td>High</td>
+<td>Select “Scoreboard” button to see every scores you have.</td>
 </tr>
 </tbody>
 </table>
