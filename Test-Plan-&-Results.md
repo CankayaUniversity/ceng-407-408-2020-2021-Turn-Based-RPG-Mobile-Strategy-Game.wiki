@@ -464,12 +464,12 @@ Category	:	Acceptance<br>
 Est. Time Needed	:	2 minutes<br>
 Dependency	:	The similation is executed.<br>
 Setup	:	The similation need install.<br>
-Procedure	:	[A01] Select “Play” button from main menu.<br>[A02]Select “GOBLIN” button.[V01]Character will be displayed <br>
+Procedure	:	[A01] Select “Play” button from main menu.<br>[A02]Select “GOBLIN” button.<br>[V01]Character will be displayed <br>
 Cleanup	:	Exit.
 
 ### 9.4 GUI.ASS_BTN
 TC ID	:	GUI.ASS_BTN<br>
-Purpose	:	Select “ASSASIN” button.
+Purpose	:	Select “ASSASIN” button.<br>
 Requirements	:	1.1.1<br>
 Priority	:	Medium<br>
 Category	:	Acceptance<br>
@@ -573,7 +573,7 @@ Category	:	Acceptance<br>
 Est. Time Needed	:	4 minutes<br>
 Dependency	:	The similation is executed.<br>
 Setup	:	The similation need install.<br>
-Procedure	:	[A01] Select “PLAY” button from main menu.<br> [A02] Select character types<br> [A03] Select “Ready” button.<br>[A04]Select “MAP 2” button. <br>[VO1]Game starts. <br>
+Procedure	:	[A01] Select “PLAY” button from main menu.<br> [A02] Select character types<br> [A03] Select “Ready” button.<br>[A04]Select “MAP 2” button. <br>[V01]Game starts. <br>
 Cleanup	:	Exit.
 
 ### 9.13 GUI.TUT_BTN
@@ -675,7 +675,7 @@ Procedure	: [A01] Select “Play” button from main menu.<br> [A02] Select Char
 Cleanup	:	Exit.
 
 ### 9.21 SPM.MOVE_BTN
-TC ID	:	  SPM.MOVE_BTN
+TC ID	:	  SPM.MOVE_BTN<br>
 Purpose	:	  Characters change positions on the map for battle.<br>
 Requirements	:	1.1.1<br>
 Priority	:	High<br>
@@ -688,7 +688,7 @@ Procedure	: [A01] Select “Play” button from main menu.<br> [A02] Select Char
 Cleanup	:	Exit.
 
 ### 9.22 SPM.ATTCK_BTN
-TC ID	:	 SPM.ATTCK_BTN
+TC ID	:	 SPM.ATTCK_BTN<br>
 Purpose	:	 Characters attack to opponent to win.<br>
 Requirements	:	1.1.1<br>
 Priority	:	High<br>
@@ -701,7 +701,7 @@ Procedure	: [A01] Select “Play” button from main menu.<br> [A02] Select Char
 Cleanup	:	Exit.
 
 ### 9.23 SPM.DEF_BTN
-TC ID	:	 SPM.DEF_BTN
+TC ID	:	 SPM.DEF_BTN<br>
 Purpose	:	  Characters goes into defender mode.<br>
 Requirements	:	1.1.1<br>
 Priority	:	High<br>
@@ -714,7 +714,7 @@ Procedure	: [A01] Select “Play” button from main menu.<br> [A02] Select Char
 Cleanup	:	Exit.
 
 ### 9.24 SPM.SB_BTN
-TC ID	:	 SPM.SB_BTN
+TC ID	:	 SPM.SB_BTN<br>
 Purpose	:	  Players see every score in the game.<br>
 Requirements	:	1.1.1<br>
 Priority	:	High<br>
