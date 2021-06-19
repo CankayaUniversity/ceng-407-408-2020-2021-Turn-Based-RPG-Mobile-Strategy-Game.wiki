@@ -440,7 +440,7 @@ Category	:       Acceptance<br>
 Est. Time Needed:       1 minutes<br>
 Dependency	:        The similation is executed.<br>
 Setup           :       The similation need install.<br>
-Procedure	:       [A01] 	Select “Play” button from main menu. [V01]  Character Classes will be displayed<br>
+Procedure	:       [A01] 	Select “Play” button from main menu.<br> [V01]  Character Classes will be displayed<br>
 Cleanup	        :       Exit.
 
 ### 9.2 GUI.SUP_BTN
@@ -452,7 +452,7 @@ Category : Acceptance<br>
 Est. Time Needed : 1 minutes<br>
 Dependency : The similation is executed.<br>
 Setup : The similation need install.<br>
-Procedure : [A01] Select “Play" button from main menu. [A02]Select “SUPPORTER” button. [V01]  Character will be displayed.
+Procedure : [A01] Select “Play" button from main menu.<br> [A02]Select “SUPPORTER” button.<br> [V01]  Character will be displayed.
 Cleanup	: Exit.
 
 ### 9.3 GUI.GBLN_BTN
@@ -464,7 +464,7 @@ Category	:	Acceptance<br>
 Est. Time Needed	:	2 minutes<br>
 Dependency	:	The similation is executed.<br>
 Setup	:	The similation need install.<br>
-Procedure	:	[A01] Select “Play” button from main menu.[A02]Select “GOBLIN” button.[V01]Character will be displayed <br>
+Procedure	:	[A01] Select “Play” button from main menu.<br>[A02]Select “GOBLIN” button.[V01]Character will be displayed <br>
 Cleanup	:	Exit.
 
 ### 9.4 GUI.ASS_BTN
@@ -476,7 +476,7 @@ Category	:	Acceptance<br>
 Est. Time Needed	:	2 minutes<br>
 Dependency	:	The similation is executed.<br>
 Setup	:	The similation need install.<br>
-Procedure	:	[A01] Select “Play” button from main menu.[A02]Select “ASSASIN” button.[V01]Character will be displayed <br>
+Procedure	:	[A01] Select “Play” button from main menu.<br>[A02]Select “ASSASIN” button.<br>[V01]Character will be displayed <br>
 Cleanup	:	Exit.
 
 ### 9.5 GUI.HAW_BTN
@@ -488,7 +488,7 @@ Category	:	Acceptance<br>
 Est. Time Needed	:	2 minutes<br>
 Dependency	:	The similation is executed.<br>
 Setup	:	The similation need install.<br>
-Procedure	:	[A01] Select “Play” button from main menu.[A02] Select “HAWKEYE” button.[V01]Character will be displayed <br>
+Procedure	:	[A01] Select “Play” button from main menu.<br>[A02] Select “HAWKEYE” button.<br>[V01]Character will be displayed <br>
 Cleanup	:	Exit.
 
 ### 9.6 GUI.HEAL_BTN
@@ -500,7 +500,7 @@ Category	:	Acceptance<br>
 Est. Time Needed	:	2 minutes<br>
 Dependency	:	The similation is executed.<br>
 Setup	:	The similation need install.<br>
-Procedure	:	[A01] Select “Play” button from main menu.[A02].GUI.HEAL_BTN.[V01]Character will be displayed <br>
+Procedure	:	[A01] Select “Play” button from main menu.<br>[A02]Select “HEALER” button.<br>[V01]Character will be displayed <br>
 Cleanup	:	Exit.
 
 ### 9.7 GUI.PAL_BTN
@@ -512,10 +512,10 @@ Category	:	Acceptance<br>
 Est. Time Needed	:	2 minutes<br>
 Dependency	:	The similation is executed.<br>
 Setup	:	The similation need install.<br>
-Procedure	:	[A01] Select “Play” button from main menu.[A02] Select “PALADIN” button.[V01]Character will be displayed <br>
+Procedure	:	[A01] Select “Play” button from main menu.<br>[A02] Select “PALADIN” button.<br>[V01]Character will be displayed <br>
 Cleanup	:	Exit.
 
-### 9.7 GUI.MUT_BTN
+### 9.8 GUI.MUT_BTN
 TC ID	:	GUI.MUT_BTN<br>
 Purpose	:	 Select “MUTANT” button.<br>
 Requirements	:	1.1.1<br>
@@ -524,7 +524,7 @@ Category	:	Acceptance<br>
 Est. Time Needed	:	2 minutes<br>
 Dependency	:	The similation is executed.<br>
 Setup	:	The similation need install.<br>
-Procedure	:	[A01] Select “Play” button from main menu.[A02] Select “MUTANT” button.[V01]Character will be displayed <br>
+Procedure	:	[A01] Select “Play” button from main menu.<br>[A02] Select “MUTANT” button.<br>[V01]Character will be displayed <br>
 Cleanup	:	Exit.
 
 ### 9.9 GUI.WITCH_BTN
@@ -536,7 +536,7 @@ Category	:	Acceptance<br>
 Est. Time Needed	:	2 minutes<br>
 Dependency	:	The similation is executed.<br>
 Setup	:	The similation need install.<br>
-Procedure	:	[A01] Select “Play” button from main menu.[A02]Select “WITCH” button. [V01]Character will be displayed .<br>
+Procedure	:	[A01] Select “Play” button from main menu.<br>[A02]Select “WITCH” button. <br>[V01]Character will be displayed .<br>
 Cleanup	:	Exit.
 
 ### 9.10 GUI.RDY_BTN
@@ -552,7 +552,7 @@ Procedure	:	[A01] Select “PLAY” button from main menu.<br>
 [A02] Select character types.<br>[A03]Select “Ready” button.<br>
 Cleanup	:	Exit.
 
-### 9.6 GUI.MAP1_BTN
+### 9.11 GUI.MAP1_BTN
 TC ID	:	GUI.MAP1_BTN<br>
 Purpose	:	Select “MAP1” button.<br>
 Requirements	:	1.1.1<br>
@@ -564,31 +564,43 @@ Setup	:	The similation need install.<br>
 Procedure	:	[A01] Select “PLAY” button from main menu.<br> [A02] Select character types<br> [A03] Select “Ready” button.<br>[A04]Select “MAP 1” button. <br>[VO1]Game starts. <br>
 Cleanup	:	Exit.
 
-### 9.7 GUI.P_BTN
-TC ID :	GUI.P_BTN<br>
-Purpose	: Select “Pause” button.<br>
+### 9.12 GUI.MAP2_BTN
+TC ID	:	GUI.MAP2_BTN<br>
+Purpose	:	Select “MAP2” button.<br>
+Requirements	:	1.1.1<br>
+Priority	:	High<br>
+Category	:	Acceptance<br>
+Est. Time Needed	:	4 minutes<br>
+Dependency	:	The similation is executed.<br>
+Setup	:	The similation need install.<br>
+Procedure	:	[A01] Select “PLAY” button from main menu.<br> [A02] Select character types<br> [A03] Select “Ready” button.<br>[A04]Select “MAP 2” button. <br>[VO1]Game starts. <br>
+Cleanup	:	Exit.
+
+### 9.13 GUI.TUT_BTN
+TC ID :	GUI.TUT_BTN<br>
+Purpose	:  Select “Tutorial” button<br>
 Requirements : 1.1.1<br>
 Priority : Medium<br>
 Category : Acceptance<br>
 Est. Time Needed : 3 minutes<br>
 Dependency : The similation is executed.<br>
 Setup :	The similation need install.<br>
-Procedure : [A01] Select “Pause” button in the Game mode. [V01] Continue,Sound On/OFF and Exit will be displayed screen.<br>
-Cleanup	: Continue
+Procedure : [A01] Select “Tutorial” button in the Main Menu<br> [V01] Players will see how to play Clash of Honor.<br>
+Cleanup	: Exit.
 
-### 9.8 GUI.CNT_BTN
-TC ID : GUI.CNT_BTN<br>
-Purpose	: Select “Continue” button.<br>
+### 9.14 GUI.EXT_BTN 
+TC ID :  GUI.EXT_BTN<br>
+Purpose	:  Select “Exit” button<br>
 Requirements : 1.1.1<br>
 Priority : High<br>
 Category : Acceptance<br>
 Est. Time Needed	:	2 minutes<br>
 Dependency : The similation is executed.<br>
 Setup : The similation need install.<br>
-Procedure : [A01] Select “Continue” button in the game mode. [V01] Player continue to play the game.<br>
-Cleanup	: Continue
+Procedure : [A01]Select “Exit” button in Main Menu.<br>[V01] Game will close. <br>[A02]Select “Exit” button in Game Mode.<br>[V01] Game will close. <br>
+Cleanup	: Exit.
 
-### 9.9 GUI.SLMAP_BTN
+### 9.15 GUI.MOF_BTN
 TC ID : GUI.MOF_BTN<br>
 Purpose	: Select “Sound ON/OFF” button.<br>
 Requirements : 1.1.1<br>
@@ -597,10 +609,10 @@ Category : Acceptance<br>
 Est. Time Needed : 2 minutes<br>
 Dependency : The similation is executed.<br>
 Setup : The similation need install.<br>
-Procedure : [A01] Select “Sound On/OFF” button in the Main Menu. [V01] Sound open/close. [A02] Select “Sound On/OFF” button in the Game mode to select Pause button. [V02] Sound open/close.<br>
+Procedure : [A01] Select “Sound On/OFF” button in the Main Menu.<br> [V01] Sound open/close. <br>[A02] Select “Sound On/OFF” button in the Game mode to select Pause button.<br> [V02] Sound open/close.<br>
 Cleanup	: Exit/Continue
 
-### 9.10 GUI.CR_BTN
+### 9.16 GUI.CR_BTN
 TC ID :	GUI.CR_BTN<br>
 Purpose : Select “Credits” button.<br>
 Requirements : 1.1.1<br>
@@ -609,10 +621,10 @@ Category : Acceptance<br>
 Est. Time Needed : 1 minutes<br>
 Dependency : The similation is executed.<br>
 Setup : The similation need install.<br>
-Procedure : [A01] Select “Credits” button in the Main Menu. [V01] Player will see every role in the production of the game.
+Procedure : [A01] Select “Credits” button in the Main Menu.<br> [V01] Player will see every role in the production of the game.<br>
 Cleanup : Exit.
 
-### 9.11 GUI.OPT_BTN
+### 9.17 GUI.OPT_BTN
 TC ID	:	GUI.OPT_BTN<br>
 Purpose	:	Select “Options” button.<br>
 Requirements	:	1.1.1<br>
@@ -621,10 +633,10 @@ Category	:	Acceptance<br>
 Est. Time Needed	:	3 minutes<br>
 Dependency	:	The similation is executed.<br>
 Setup	:	The similation need install.<br>
-Procedure	:	[A01] Select “Options” button. [V01]  Player can take a break during the match.Then continue or exit.<br>
+Procedure	:	[A01] Select “Options” button. <br>[V01]  Player can take a break during the match.Then continue or exit.<br>
 Cleanup	:	Exit.
 
-### 9.12 GUI.SB_BTN
+### 9.18 GUI.SB_BTN
 TC ID	:	GUI.SB_BTN<br>
 Purpose	:	Select “Scoreboard” button.<br>
 Requirements	:	1.1.1<br>
@@ -633,54 +645,84 @@ Category	:	Acceptance<br>
 Est. Time Needed	:	2 minutes<br>
 Dependency	:	The similation is executed.<br>
 Setup	:	The similation need install.<br>
-Procedure	: [A01] Select “Scoreboard” button. [V01]  Player can see every scores.<br>
+Procedure	: [A01] Select “Scoreboard” button.<br> [V01]  Player can see every scores.<br>
 Cleanup	:	Exit.
 
-### 9.13 SPM.EXM.01
-TC ID	:	SPM_EXM_01<br>
-Purpose	:	Click onto an enemy for looking enemy's info which is on the map.<br>
+### 9.19 SPM.EXM.01
+TC ID	:	SPM.RES_BTN<br>
+Purpose	:	 Player can continue to the game.<br>
 Requirements	:	1.1.1<br>
 Priority	:	High<br>
 Category	:	Acceptance<br>
 Est. Time Needed	:	3 minutes<br>
 Dependency	:	The similation is executed.<br>
 Setup	:	The similation need install.<br>
-Procedure	: [A01] Select “Player Single Player” button from main menu. [A02] Select “Select Character” button. [A03] Select “Select Map” button
-[A04] Select “Ready” button. [A05] Select, and Click onto an enemy.<br>
+Procedure	: [A01] Select “Play” button from main menu.<br> [A02] Select Characters<br> [A03]Select Map.<br> 
+[A04] When player stop the game,click Resume button. <br>[A05]Game continue. <br>
 Cleanup	:	Exit.
 
-### 9.14 SPM.EXM.02
-TC ID	:	SPM_EXM_02<br>
-Purpose	:	Click onto the character for moving to on the map. (1 square move into left, right, up, or down in each time)<br>
+### 9.20 SPM.RMM_BTN
+TC ID	:	 SPM.RMM_BTN<br>
+Purpose	:	 Back to Main Menu<br>
 Requirements	:	1.1.1<br>
 Priority	:	High<br>
 Category	:	Acceptance<br>
 Est. Time Needed	:	3 minutes<br>
 Dependency	:	The similation is executed.<br>
 Setup	:	The similation need install.<br>
-Procedure	: [A01] 	Select “Player Single Player” button from main menu. [A02] Select “Select Character” button.[A03] Select “Select Map” button. [A04] Select “Ready” button. [A05] Click onto the character.  <br>
+Procedure	: [A01] Select “Play” button from main menu.<br> [A02] Select Characters<br> [A03]Select Map.<br> 
+[A04]When player stop the game,click Return Main Menu button.<br>[A05]Back to Main Menu.<br>
 Cleanup	:	Exit.
 
-### 9.15 SPM.EXM.03
-TC ID	:	SPM_EXM_03<br>
-Purpose	:	Click onto an enemy for looking enemy's info which is on the map.<br>
+### 9.21 SPM.MOVE_BTN
+TC ID	:	  SPM.MOVE_BTN
+Purpose	:	  Characters change positions on the map for battle.<br>
 Requirements	:	1.1.1<br>
 Priority	:	High<br>
 Category	:	Acceptance<br>
 Est. Time Needed	:	3 minutes<br>
 Dependency	:	The similation is executed.<br>
 Setup	:	The similation need install.<br>
-Procedure	: [A01] Select “Player Single Player” button from main menu. [A02] Select “Select Character” button. [A03] Select “Select Map” button. [A04] Select “Ready” button. [A05] Click onto an enemy.<br>
+Procedure	: [A01] Select “Play” button from main menu.<br> [A02] Select Characters<br> [A03]Select Map.<br> 
+[A04]Click onto MOVE button.<br>[A05]Character move.<br>
 Cleanup	:	Exit.
 
-### 9.16 SPM.EXM.04
-TC ID	:	SPM_EXM_04<br>
-Purpose	:	Dragging character into free space on the map.<br>
+### 9.22 SPM.ATTCK_BTN
+TC ID	:	 SPM.ATTCK_BTN
+Purpose	:	 Characters attack to opponent to win.<br>
 Requirements	:	1.1.1<br>
 Priority	:	High<br>
 Category	:	Acceptance<br>
 Est. Time Needed	:	3 minutes<br>
 Dependency	:	The similation is executed.<br>
 Setup	:	The similation need install.<br>
-Procedure	: [A01] Select “Player Single Player” button from main menu. [A02] Select “Select Character” button. [A03] Select “Select Map” button. [A04] Select “Ready” button. [A05] Dragging character into free space.<br>
+Procedure	: [A01] Select “Play” button from main menu.<br> [A02] Select Characters<br> [A03]Select Map.<br> 
+[A04]Click onto ATTACK button.<br>[A05]Character attack.<br>
 Cleanup	:	Exit.
+
+### 9.23 SPM.DEF_BTN
+TC ID	:	 SPM.DEF_BTN
+Purpose	:	  Characters goes into defender mode.<br>
+Requirements	:	1.1.1<br>
+Priority	:	High<br>
+Category	:	Acceptance<br>
+Est. Time Needed	:	3 minutes<br>
+Dependency	:	The similation is executed.<br>
+Setup	:	The similation need install.<br>
+Procedure	: [A01] Select “Play” button from main menu.<br> [A02] Select Characters<br> [A03]Select Map.<br> 
+[A04]Click onto DEFENCE button.<br>[A05]Character in defender mode.<br>
+Cleanup	:	Exit.
+
+### 9.24 SPM.SB_BTN
+TC ID	:	 SPM.SB_BTN
+Purpose	:	  Players see every score in the game.<br>
+Requirements	:	1.1.1<br>
+Priority	:	High<br>
+Category	:	Acceptance<br>
+Est. Time Needed	:	3 minutes<br>
+Dependency	:	The similation is executed.<br>
+Setup	:	The similation need install.<br>
+Procedure	: [A01] Select “Play” button from main menu.<br> [A02] Select Characters<br> [A03]Select Map.<br> 
+[A04]Click onto SCOREBOARD button.<br>[A05]Players see every score.<br>
+Cleanup	:	Exit.
+
