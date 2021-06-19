@@ -455,28 +455,88 @@ Setup : The similation need install.<br>
 Procedure : [A01] Select “Play" button from main menu. [A02]Select “SUPPORTER” button. [V01]  Character will be displayed.
 Cleanup	: Exit.
 
-### 9.3 GUI.SLMAP_BTN
-TC ID	:	GUI.SCC_BTN<br>
-Purpose	:	Select “Select Map” button.<br>
+### 9.3 GUI.GBLN_BTN
+TC ID	:	GUI.GBLN_BTN<br>
+Purpose	:	Select “GOBLIN” button.<br>
 Requirements	:	1.1.1<br>
 Priority	:	Medium<br>
 Category	:	Acceptance<br>
 Est. Time Needed	:	2 minutes<br>
 Dependency	:	The similation is executed.<br>
 Setup	:	The similation need install.<br>
-Procedure	:	[A01] 	Select “Player Single Player” button from main menu. [A02] Select “Select Character” button. [A03] Select “Select Map” button. [V01] Ready button will be seen in the screen.<br>
+Procedure	:	[A01] Select “Play” button from main menu.[A02]Select “GOBLIN” button.[V01]Character will be displayed <br>
 Cleanup	:	Exit.
 
-### 9.4 GUI.RDY_BTN
-TC ID	:	GUI.RDY_BTN<br>
-Purpose	:	Select “Ready” button.<br>
+### 9.4 GUI.ASS_BTN
+TC ID	:	GUI.ASS_BTN<br>
+Purpose	:	Select “ASSASIN” button.
+Requirements	:	1.1.1<br>
+Priority	:	Medium<br>
+Category	:	Acceptance<br>
+Est. Time Needed	:	2 minutes<br>
+Dependency	:	The similation is executed.<br>
+Setup	:	The similation need install.<br>
+Procedure	:	[A01] Select “Play” button from main menu.[A02]Select “ASSASIN” button.[V01]Character will be displayed <br>
+Cleanup	:	Exit.
+
+### 9.5 GUI.HAW_BTN
+TC ID	:	GUI.HAW_BTN<br>
+Purpose	:	 Select “HAWKEYE” button.<br>
+Requirements	:	1.1.1<br>
+Priority	:	Medium<br>
+Category	:	Acceptance<br>
+Est. Time Needed	:	2 minutes<br>
+Dependency	:	The similation is executed.<br>
+Setup	:	The similation need install.<br>
+Procedure	:	[A01] Select “Play” button from main menu.[A02] Select “HAWKEYE” button.[V01]Character will be displayed <br>
+Cleanup	:	Exit.
+
+### 9.6 GUI.HEAL_BTN
+TC ID	:	.GUI.HEAL_BTN<br>
+Purpose	:	Select “GOBLIN” button.<br>
+Requirements	:	1.1.1<br>
+Priority	:	Medium<br>
+Category	:	Acceptance<br>
+Est. Time Needed	:	2 minutes<br>
+Dependency	:	The similation is executed.<br>
+Setup	:	The similation need install.<br>
+Procedure	:	[A01] Select “Play” button from main menu.[A02].GUI.HEAL_BTN.[V01]Character will be displayed <br>
+Cleanup	:	Exit.
+
+### 9.7 GUI.PAL_BTN
+TC ID	:	GUI.PAL_BTN<br>
+Purpose	:	 Select “PALADIN” button.<br>
+Requirements	:	1.1.1<br>
+Priority	:	Medium<br>
+Category	:	Acceptance<br>
+Est. Time Needed	:	2 minutes<br>
+Dependency	:	The similation is executed.<br>
+Setup	:	The similation need install.<br>
+Procedure	:	[A01] Select “Play” button from main menu.[A02] Select “PALADIN” button.[V01]Character will be displayed <br>
+Cleanup	:	Exit.
+
+### 9.7 GUI.MUT_BTN
+TC ID	:	GUI.MUT_BTN<br>
+Purpose	:	 Select “MUTANT” button.<br>
+Requirements	:	1.1.1<br>
+Priority	:	Medium<br>
+Category	:	Acceptance<br>
+Est. Time Needed	:	2 minutes<br>
+Dependency	:	The similation is executed.<br>
+Setup	:	The similation need install.<br>
+Procedure	:	[A01] Select “Play” button from main menu.[A02] Select “MUTANT” button.[V01]Character will be displayed <br>
+Cleanup	:	Exit.
+
+### 9.9 GUI.WITCH_BTN
+TC ID	:	GUI.WITCH_BTN<br>
+Purpose	:	 Select “WITCH” button<br>
 Requirements	:	1.1.1<br>
 Priority	:	High<br>
 Category	:	Acceptance<br>
 Est. Time Needed	:	2 minutes<br>
 Dependency	:	The similation is executed.<br>
 Setup	:	The similation need install.<br>
-Procedure	:	[A01] Select “Player Single Player” button from main menu. [A02] Select “Select Character” button. [A03] Select “Select Map” button. [A04] Select “Ready” button. [V01] Game will start after you press ready button.<br>
+Procedure	:	[A01] Select “Play” button from main menu.[A02]Select “WITCH” button. [V01]Character will be displayed .<br>
 Cleanup	:	Exit.
 
 ### 9.5 GUI.TUT_BTN
