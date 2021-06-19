@@ -200,20 +200,55 @@ Requirements for the test environment:
 ## 8. Test Design Specifitaions
 The Test Design Specification will be written for the following top-level functionality.
 ### 8.1 Subfeatures to be tested for User
-#### 8.1.1 Graphical User Face (GUI)&Sıngle Player Mode(SPM
+#### 8.1.1 Graphical User Face (GUI)&Sıngle Player Mode(SPM)
 ##### 8.1.1.1 Play (GUI.PLY_BTN)
 Player selects PLAY button to move on to game.
-##### 8.1.1.2 Player selects Select Character button to creates strategies by choosing from different characters.
-##### 8.1.1.3 Player can select the Game map by clickling Select Map button.
-##### 8.1.1.4 Users can enter ready button to start the game.
-##### 8.1.1.5 Player selects the Tutorial button and learns about the gameplay.
-##### 8.1.1.6 Player can close the game with clicking Return to Exit button.
-##### 8.1.1.7 Player can pause the game with clicking Pause button.
-##### 8.1.1.8 Player can continue game with selecting the Continue button.
-##### 8.1.1.9 Player selects the Sound On/Off button and turns the music off and on.
-##### 8.1.1.10 Player will see every role in the production of the game.
-##### 8.1.1.11 The player can take a break during the match. Then continue or exit the game. Also, the player can change sound settings.
-##### 8.1.1.12 Player can see scores in Scoreboard operation.
+##### 8.1.1.2 Supporter (GUI.SUP_BTN)
+Player can select the Supporter character type to click SUPPORTER button.
+##### 8.1.1.3 Goblin(GUI.GBLN_BTN)
+Player can select the Goblin character type to click Goblin button.
+##### 8.1.1.4 Assasin(GUI.ASS_BTN)
+Player can select the Assasin character type to click Assasin button.
+##### 8.1.1.5 Hawkeye(GUI.HAW_BTN)
+Player can select the Hawkeye character type to click Hawkeye button
+##### 8.1.1.6 Healer (GUI.HEAL_BTN)
+Player can select the Healer character type to click Healer button.
+##### 8.1.1.7 Paladin (GUI.PAL_BTN)
+Player can select the Paladin character type to click Paladin button.
+##### 8.1.1.8 Mutant (GUI.MUT_BTN)
+Player can select the Mutant character type to click Mutant button.
+##### 8.1.1.9 Witch (GUI.WITCH_BTN)
+Player can select the Witch character type to click Witch button.
+##### 8.1.1.10 Ready(GUI.RDY_BTN)
+Users can enter ready button to start the game.
+##### 8.1.1.11 MAP 1 (GUI.MAP1_BTN)
+Player can select to play map 1 between 2 maps.Then game starts.
+##### 8.1.1.12 MAP 2(GUI.MAP2_BTN)
+Player can select to play map 2 between 2 maps.Then game starts.
+##### 8.1.1.13 Tutorial(GUI.TUT_BTN)
+Player selects the Tutorial button and learns about the gameplay.
+##### 8.1.1.14 Exit(GUI.EXT_BTN)
+Player can close the game with clicking Return to Exit button.
+##### 8.1.1.15  (-> (GUI.YTOI_BTN)
+Player can continue game with selecting the (-> button.
+##### 8.1.1.16 Sound On/Off (GUI.MOF_BTN)
+Player selects the Sound On/Off button and turns the music off and on.
+##### 8.1.1.17 Credits (GUI.CR_BTN)
+Player will see every role in the production of the game.
+##### 8.1.1.18 Options (GUI.OPT_BTN)
+Player will see Sound ON/OFF AND BACK buttons in the SETTINGS button
+##### 8.1.1.19 Scoreboard (SPM.SB_BTN)
+Player can see scores in Scoreboard operation.
+##### 8.1.1.20 Resume (SPM.RES_BTN)
+Player can continue game with selecting Resume button.
+##### 8.1.1.9 Return Main Menu(SPM.RMM_BTN)
+Player can return to Main Menu.
+##### 8.1.1.10 Move (SPM.MOVE_BTN)
+Characters change positions on the map for battle.
+##### 8.1.1.11 Attack (SPM.ATTCK_BTN)
+Characters attack to opponent to win.
+##### 8.1.1.12 Defence(SPM.DEF_BTN)
+Characters goes into defender mode.
 #### 8.1.2 Subfeatures Not To Be Tested
 All the subfeatures is to be tested.
 #### 8.1.3 Approach
