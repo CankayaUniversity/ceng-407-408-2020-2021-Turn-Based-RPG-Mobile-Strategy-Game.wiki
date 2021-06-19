@@ -200,8 +200,9 @@ Requirements for the test environment:
 ## 8. Test Design Specifitaions
 The Test Design Specification will be written for the following top-level functionality.
 ### 8.1 Subfeatures to be tested for User
-#### 8.1.1 Graphical User Face (GUI)
-##### 8.1.1.1 User can select Play Single Player mode by clicking the Single Player button.
+#### 8.1.1 Graphical User Face (GUI)&Sıngle Player Mode(SPM
+##### 8.1.1.1 Play (GUI.PLY_BTN)
+Player selects PLAY button to move on to game.
 ##### 8.1.1.2 Player selects Select Character button to creates strategies by choosing from different characters.
 ##### 8.1.1.3 Player can select the Game map by clickling Select Map button.
 ##### 8.1.1.4 Users can enter ready button to start the game.
