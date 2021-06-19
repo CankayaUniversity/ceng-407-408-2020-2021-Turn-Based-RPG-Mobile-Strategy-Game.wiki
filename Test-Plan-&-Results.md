@@ -267,58 +267,58 @@ There is no subfeatures to be tested for Item Pass/Fail Criteria.
 </thead>
 <tbody>
 <tr>
-<td>GUI.SP_BTN</td>
+<td>GUI.PLY_BTN </td>
 <td>1.1.1</td>
 <td>High</td>
-<td>Select “Single Player” button.After clicking,”Select Class Button” will be displayed.</td>
+<td>Select “Play” button.After clicking,character types will be displayed.</td>
 </tr>
 <tr>
-<td>GUI.SCC_BTN</td>
+<td>GUI.SUP_BTN </td>
 <td>1.1.1</td>
 <td>High</td>
-<td>Select “Character Classes” button between different character classes.After clicking,”Select Map” button will be displayed.</td>
+<td>Player selects SUPPORTER character.</td>
 </tr>
 <tr>
-<td>GUI.SLMAP_BTN</td>
+<td>GUI.GBLN_BTN</td>
 <td>1.1.1</td>
 <td>High</td>
-<td>Select “Select Map” button.After select map,you will be ready for playing game.</td>
+<td>Player selects GOBLIN character.</td>
 </tr>
 <tr>
-<td>GUI.RDY_BTN</td>
+<td>GUI.ASS_BTN</td>
 <td>1.1.1</td>
 <td>High</td>
-<td>Select “Ready” button to start the game.</td>
+<td>Player selects ASSASIN character.</td>
 </tr>
 <tr>
-<td>GUI.TUT_BTN</td>
+<td>GUI.HAW_BTN </td>
 <td>1.1.1</td>
 <td>High</td>
-<td>Select “Tutorial” button.After selecting gameplay tips will be displayed.</td>
+<td>Players select HAWKEYE character.</td>
 </tr>
 <tr>
-<td>GUI.EXT_BTN</td>
+<td>GUI.HEAL_BTN </td>
 <td>1.1.1</td>
 <td>High</td>
-<td>Select “Exit” button.After selecting,the game is closed.</td>
+<td>Player selects HEALER character.</td>
 </tr>
 <tr>
-<td>GUI.P_BTN</td>
+<td>GUI.PAL_BTN</td>
 <td>1.1.1</td>
 <td>High</td>
-<td>Select “Pause” button.After selecting,the game is paused.</td>
+<td>Player selects PALADIN character.</td>
 </tr>
 <tr>
-<td>GUI.CNT_BTN</td>
+<td>GUI.MUT_BTN</td>
 <td>1.1.1</td>
 <td>High</td>
-<td>Select “Continue” button if game is paused,then you can continue to play the game.</td>
+<td>Player selects MUTANT character.</td>
 </tr>
 <tr>
-<td>GUI.MOF_BTN</td>
+<td>GUI.WITCH_BTN </td>
 <td>1.1.1</td>
 <td>High</td>
-<td>Select “Sound ON/OFF” button to open/close the sound.This is reachable in from game screen and menu screen.</td>
+<td>Player selects WITCH character</td>
 </tr>
 <tr>
 <td>GUI.CR_BTN</td>
@@ -327,16 +327,52 @@ There is no subfeatures to be tested for Item Pass/Fail Criteria.
 <td>Select “Credit” button to see roles in production of the game.</td>
 </tr>
 <tr>
+<td>GUI.RDY_BTN </td>
+<td>1.1.1</td>
+<td>High</td>
+<td>Player can select ready button after they choose character types.</td>
+</tr>
+<tr>
+<td>GUI.MAP1_BTN </td>
+<td>1.1.1</td>
+<td>High</td>
+<td>Select “MAP1” button to play in MAP1.</td>
+</tr>
+<tr>
+<td>GUI.MAP2_BTN </td>
+<td>1.1.1</td>
+<td>High</td>
+<td>Select “MAP2” button to play in MAP2.</td>
+</tr>
+<tr>
+<td>GUI.TUT_BTN</td>
+<td>1.1.1</td>
+<td>High</td>
+<td> Player selects the Tutorial button and learn about gameplay.</td>
+</tr>
+<tr>
+<td>GUI.EXT_BTN</td>
+<td>1.1.1</td>
+<td>High</td>
+<td>Player can close the game.</td>
+</tr>
+<tr>
+<td>GUI.MOF_BTN</td>
+<td>1.1.1</td>
+<td>High</td>
+<td> Player can close/open the sound.</td>
+</tr>
+<tr>
+<td>GUI.CR_BTN</td>
+<td>1.1.1</td>
+<td>High</td>
+<td> Player can see every role in the production of the game.</td>
+</tr>
+<tr>
 <td>GUI.OPT_BTN</td>
 <td>1.1.1</td>
 <td>High</td>
-<td>Select “Options” button to take a break during the match.You will also continue the game.</td>
-</tr>
-<tr>
-<td>GUI.SB_BTN</td>
-<td>1.1.1</td>
-<td>High</td>
-<td>Select “Scoreboard” button to see every scores you have.</td>
+<td>Player will see Sound on/Off and Back buttons in Options menu.</td>
 </tr>
 </tbody>
 </table>
