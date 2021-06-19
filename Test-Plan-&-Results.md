@@ -431,28 +431,28 @@ There is no subfeatures to be tested for Item Pass/Fail Criteria.
 </table>
 
 ## 9. Detailed Test Cases
-### 9.1 GUI.SP_BTN
-TC ID           :       GUI.SP_BTN<br>
-Purpose         :       Select “Play Single Player” button.<br>
+### 9.1 GUI.PLY_BTN
+TC ID           :       GUI.PLY_BTN<br>
+Purpose         :       Select “Play” button.<br>
 Requirements	:       1.1.1<br>
 Priority	:       High<br>
 Category	:       Acceptance<br>
 Est. Time Needed:       1 minutes<br>
 Dependency	:        The similation is executed.<br>
 Setup           :       The similation need install.<br>
-Procedure	:       [A01] 	Select “Player Single Player” button from main menu. [V01]  “Select Character Classes” will be displayed<br>
+Procedure	:       [A01] 	Select “Play” button from main menu. [V01]  Character Classes will be displayed<br>
 Cleanup	        :       Exit.
 
-### 9.2 GUI.SCC_BTN
-TC ID : GUI.SCC_BTN<br>
-Purpose	: Select “Select Character Class” button.<br>
+### 9.2 GUI.SUP_BTN
+TC ID : GUI.SUP_BTN<br>
+Purpose	: Select “SUPPORTER” button.<br>
 Requirements : 1.1.1<br>
 Priority : High<br>
 Category : Acceptance<br>
 Est. Time Needed : 1 minutes<br>
 Dependency : The similation is executed.<br>
 Setup : The similation need install.<br>
-Procedure : [A01] Select “Player Single Player” button from main menu. [A02] Select “Select Character” button. [V01]  Characters will be displayed. [V02]  “Select Map” will be displayed.<br>
+Procedure : [A01] Select “Play" button from main menu. [A02]Select “SUPPORTER” button. [V01]  Character will be displayed.
 Cleanup	: Exit.
 
 ### 9.3 GUI.SLMAP_BTN
