@@ -411,10 +411,10 @@ for the era and high poly.<br>
 
 ## 4.TEST PLAN
 
-## 1. Test Plan Identifier
+###  4.1. Test Plan Identifier
 Ceng408.TP.2021
-## 2. Introduction
-### 2.1 Version Control
+###  4.2. Introduction
+### 4.2.1 Version Control
 <table role="version_table">
 <thead>
 <tr>
@@ -432,11 +432,11 @@ Ceng408.TP.2021
 </tbody>
 </table>
 
-### 2.2
+### 4.2.2
 Users of Clash of Honor indicated in SRS document will test the game. Buttons,characters and game system features will be tested.
-### 2.3 Scope
+### 4.2.3 Scope
 Test plan, test cases and test design features will be reached in that document.
-### 2.4 Definitions, Acronyms and Abbreviations
+### 4.2.4 Definitions, Acronyms and Abbreviations
 <table role="table">
 <thead>
 <tr>
@@ -480,27 +480,27 @@ Test plan, test cases and test design features will be reached in that document.
 </tbody>
 </table>
 
-## 3. Features To Be Tested
+## 4.3. Features To Be Tested
 This section provides a list of all the main features to be tested and a brief explanation. A Test Design Specification for each major feature will be attached at the end of this document.
-### 3.1 Graphical User Interface
+### 4.3.1 Graphical User Interface
 Graphical User Interface parts used in this Project.Player will see menü with Tutorial, Single Player Mode,Sound On/Off,Credits and Exit. These parts also have some common parts. GUI includes testing of GUI components such as objects,character classes buttons, etc.
-### 3.2 Menu Page (MP)
+### 4.3.2 Menu Page (MP)
 This section includes the test plan’s the Menu Page. In the Menu Page players choose the mode they want to play, also players can learn how to play the game, turn the game sound on and off, select the character, and finally exit the game. The testing of these buttons will be supposed from the participants. The testing of this requirement will make later in this document.
-### 3.3 Game Page (GP)
+### 4.3.3 Game Page (GP)
 This section contains the test plan’s the Game Page.In the Game Page player can select character classes, and the map. Player can take a break during the match. Then continue or exit the game. Also, the player can change sound settings. The testing of buttons,sounds,maps and character classes is expected.
-## 4. Features Not To Be Tested
+## 4.4. Features Not To Be Tested
 Every features which was mentioned in SRS will be contained in this test plan.
-## 5. Features Pass/Fail Criteria
-### 5.1 Exit Criteria
+## 4.5. Features Pass/Fail Criteria
+### 4.5.1 Exit Criteria
 * 100% of the test cases are executed
 * 90% of the test cases passed
 * All High and Medium Priority test cases passed
-## 6. Environmental Needs
+## 4.6. Environmental Needs
 Requirements for the test environment:
 * The game will be contrived in a genre to running on iOS, iPadOS, and Android operating system, The current OS must be 9 at least for the Apple environments for Android must be 5 at least.
 * They will be developed in 64-bit CPU architecture.
 * The many devices on the market can run the game.
-## 7. Schedule
+## 4.7. Schedule
 <table role="table">
 <thead>
 <tr>
@@ -532,65 +532,65 @@ Requirements for the test environment:
 </tbody>
 </table>
 
-## 8. Test Design Specifitaions
+## 4.8. Test Design Specifitaions
 The Test Design Specification will be written for the following top-level functionality.
-### 8.1 Subfeatures to be tested for User
-#### 8.1.1 Graphical User Face (GUI)&Sıngle Player Mode(SPM)
-##### 8.1.1.1 Play (GUI.PLY_BTN)
+### 4.8.1 Subfeatures to be tested for User
+#### 4.8.1.1 Graphical User Face (GUI)&Sıngle Player Mode(SPM)
+##### 4.8.1.1.1 Play (GUI.PLY_BTN)
 Player selects PLAY button to move on to game.
-##### 8.1.1.2 Supporter (GUI.SUP_BTN)
+##### 4.8.1.1.2 Supporter (GUI.SUP_BTN)
 Player can select the Supporter character type to click SUPPORTER button.
-##### 8.1.1.3 Goblin(GUI.GBLN_BTN)
+##### 4.8.1.1.3 Goblin(GUI.GBLN_BTN)
 Player can select the Goblin character type to click Goblin button.
-##### 8.1.1.4 Assasin(GUI.ASS_BTN)
+##### 4.8.1.1.4 Assasin(GUI.ASS_BTN)
 Player can select the Assasin character type to click Assasin button.
-##### 8.1.1.5 Hawkeye(GUI.HAW_BTN)
+##### 4.8.1.1.5 Hawkeye(GUI.HAW_BTN)
 Player can select the Hawkeye character type to click Hawkeye button
-##### 8.1.1.6 Healer (GUI.HEAL_BTN)
+##### 4.8.1.1.6 Healer (GUI.HEAL_BTN)
 Player can select the Healer character type to click Healer button.
-##### 8.1.1.7 Paladin (GUI.PAL_BTN)
+##### 4.8.1.1.7 Paladin (GUI.PAL_BTN)
 Player can select the Paladin character type to click Paladin button.
-##### 8.1.1.8 Mutant (GUI.MUT_BTN)
+##### 4.8.1.1.8 Mutant (GUI.MUT_BTN)
 Player can select the Mutant character type to click Mutant button.
-##### 8.1.1.9 Witch (GUI.WITCH_BTN)
+##### 4.8.1.1.9 Witch (GUI.WITCH_BTN)
 Player can select the Witch character type to click Witch button.
-##### 8.1.1.10 Ready(GUI.RDY_BTN)
+##### 4.8.1.1.10 Ready(GUI.RDY_BTN)
 Users can enter ready button to start the game.
-##### 8.1.1.11 MAP 1 (GUI.MAP1_BTN)
+##### 4.8.1.1.11 MAP 1 (GUI.MAP1_BTN)
 Player can select to play map 1 between 2 maps.Then game starts.
-##### 8.1.1.12 MAP 2(GUI.MAP2_BTN)
+##### 4.8.1.1.12 MAP 2(GUI.MAP2_BTN)
 Player can select to play map 2 between 2 maps.Then game starts.
-##### 8.1.1.13 Tutorial(GUI.TUT_BTN)
+##### 4.8.1.1.13 Tutorial(GUI.TUT_BTN)
 Player selects the Tutorial button and learns about the gameplay.
-##### 8.1.1.14 Exit(GUI.EXT_BTN)
+##### 4.8.1.1.14 Exit(GUI.EXT_BTN)
 Player can close the game with clicking Return to Exit button.
-##### 8.1.1.15  (-> (GUI.YTOI_BTN)
+##### 4.8.1.1.15  (-> (GUI.YTOI_BTN)
 Player can continue game with selecting the (-> button.
-##### 8.1.1.16 Sound On/Off (GUI.MOF_BTN)
+##### 4.8.1.1.16 Sound On/Off (GUI.MOF_BTN)
 Player selects the Sound On/Off button and turns the music off and on.
-##### 8.1.1.17 Credits (GUI.CR_BTN)
+##### 4.8.1.1.17 Credits (GUI.CR_BTN)
 Player will see every role in the production of the game.
-##### 8.1.1.18 Options (GUI.OPT_BTN)
+##### 4.8.1.1.18 Options (GUI.OPT_BTN)
 Player will see Sound ON/OFF AND BACK buttons in the SETTINGS button
-##### 8.1.1.19 Scoreboard (SPM.SB_BTN)
+##### 4.8.1.1.19 Scoreboard (SPM.SB_BTN)
 Player can see scores in Scoreboard operation.
-##### 8.1.1.20 Resume (SPM.RES_BTN)
+##### 4.8.1.1.20 Resume (SPM.RES_BTN)
 Player can continue game with selecting Resume button.
-##### 8.1.1.9 Return Main Menu(SPM.RMM_BTN)
+##### 4.8.1.1.9 Return Main Menu(SPM.RMM_BTN)
 Player can return to Main Menu.
-##### 8.1.1.10 Move (SPM.MOVE_BTN)
+##### 4.8.1.1.10 Move (SPM.MOVE_BTN)
 Characters change positions on the map for battle.
-##### 8.1.1.11 Attack (SPM.ATTCK_BTN)
+##### 4.8.1.1.11 Attack (SPM.ATTCK_BTN)
 Characters attack to opponent to win.
-##### 8.1.1.12 Defence(SPM.DEF_BTN)
+##### 4.8.1.1.12 Defence(SPM.DEF_BTN)
 Characters goes into defender mode.
-#### 8.1.2 Subfeatures Not To Be Tested
+#### 4.8.1.2 Subfeatures Not To Be Tested
 All the subfeatures is to be tested.
-#### 8.1.3 Approach
+#### 4.8.1.3 Approach
 This title has no subfeatures.
-#### 8.1.4 Item Pass/Fail Criteria
+#### 4.8.1.4 Item Pass/Fail Criteria
 There is no subfeatures to be tested for Item Pass/Fail Criteria.
-#### 8.1.5 Test Cases
+#### 4.8.1.5 Test Cases
 <table role="testCases_table">
 <thead>
 <tr>
@@ -712,10 +712,10 @@ There is no subfeatures to be tested for Item Pass/Fail Criteria.
 </tbody>
 </table>
 
-#### 9.1.6 Single Player
-##### 9.1.6.1 Subfeatures to be tested
-###### 9.1.6.1.1 Explore Map (SP.EXM)
-###### 9.1.6.1.2 Test Cases
+#### 4.9.1.6 Single Player
+##### 4.9.1.6.1 Subfeatures to be tested
+###### 4.9.1.6.1.1 Explore Map (SP.EXM)
+###### 4.9.1.6.1.2 Test Cases
 <table role="single_table">
 <thead>
 <tr>
@@ -765,8 +765,8 @@ There is no subfeatures to be tested for Item Pass/Fail Criteria.
 </tbody>
 </table>
 
-## 9. Detailed Test Cases
-### 9.1 GUI.PLY_BTN
+## 4.9. Detailed Test Cases
+### 4.9.1 GUI.PLY_BTN
 TC ID           :       GUI.PLY_BTN<br>
 Purpose         :       Select “Play” button.<br>
 Requirements	:       1.1.1<br>
@@ -778,7 +778,7 @@ Setup           :       The similation need install.<br>
 Procedure	:       [A01] 	Select “Play” button from main menu.<br> [V01]  Character Classes will be displayed<br>
 Cleanup	        :       Exit.
 
-### 9.2 GUI.SUP_BTN
+### 4.9.2 GUI.SUP_BTN
 TC ID : GUI.SUP_BTN<br>
 Purpose	: Select “SUPPORTER” button.<br>
 Requirements : 1.1.1<br>
@@ -790,7 +790,7 @@ Setup : The similation need install.<br>
 Procedure : [A01] Select “Play" button from main menu.<br> [A02]Select “SUPPORTER” button.<br> [V01]  Character will be displayed.
 Cleanup	: Exit.
 
-### 9.3 GUI.GBLN_BTN
+### 4.9.3 GUI.GBLN_BTN
 TC ID	:	GUI.GBLN_BTN<br>
 Purpose	:	Select “GOBLIN” button.<br>
 Requirements	:	1.1.1<br>
@@ -802,7 +802,7 @@ Setup	:	The similation need install.<br>
 Procedure	:	[A01] Select “Play” button from main menu.<br>[A02]Select “GOBLIN” button.<br>[V01]Character will be displayed <br>
 Cleanup	:	Exit.
 
-### 9.4 GUI.ASS_BTN
+### 4.9.4 GUI.ASS_BTN
 TC ID	:	GUI.ASS_BTN<br>
 Purpose	:	Select “ASSASIN” button.<br>
 Requirements	:	1.1.1<br>
@@ -814,7 +814,7 @@ Setup	:	The similation need install.<br>
 Procedure	:	[A01] Select “Play” button from main menu.<br>[A02]Select “ASSASIN” button.<br>[V01]Character will be displayed <br>
 Cleanup	:	Exit.
 
-### 9.5 GUI.HAW_BTN
+### 4.9.5 GUI.HAW_BTN
 TC ID	:	GUI.HAW_BTN<br>
 Purpose	:	 Select “HAWKEYE” button.<br>
 Requirements	:	1.1.1<br>
@@ -826,7 +826,7 @@ Setup	:	The similation need install.<br>
 Procedure	:	[A01] Select “Play” button from main menu.<br>[A02] Select “HAWKEYE” button.<br>[V01]Character will be displayed <br>
 Cleanup	:	Exit.
 
-### 9.6 GUI.HEAL_BTN
+### 4.9.6 GUI.HEAL_BTN
 TC ID	:	.GUI.HEAL_BTN<br>
 Purpose	:	Select “HEALER” button.<br>
 Requirements	:	1.1.1<br>
@@ -838,7 +838,7 @@ Setup	:	The similation need install.<br>
 Procedure	:	[A01] Select “Play” button from main menu.<br>[A02]Select “HEALER” button.<br>[V01]Character will be displayed <br>
 Cleanup	:	Exit.
 
-### 9.7 GUI.PAL_BTN
+### 4.9.7 GUI.PAL_BTN
 TC ID	:	GUI.PAL_BTN<br>
 Purpose	:	 Select “PALADIN” button.<br>
 Requirements	:	1.1.1<br>
@@ -850,7 +850,7 @@ Setup	:	The similation need install.<br>
 Procedure	:	[A01] Select “Play” button from main menu.<br>[A02] Select “PALADIN” button.<br>[V01]Character will be displayed <br>
 Cleanup	:	Exit.
 
-### 9.8 GUI.MUT_BTN
+### 4.9.8 GUI.MUT_BTN
 TC ID	:	GUI.MUT_BTN<br>
 Purpose	:	 Select “MUTANT” button.<br>
 Requirements	:	1.1.1<br>
@@ -862,7 +862,7 @@ Setup	:	The similation need install.<br>
 Procedure	:	[A01] Select “Play” button from main menu.<br>[A02] Select “MUTANT” button.<br>[V01]Character will be displayed <br>
 Cleanup	:	Exit.
 
-### 9.9 GUI.WITCH_BTN
+### 4.9.9 GUI.WITCH_BTN
 TC ID	:	GUI.WITCH_BTN<br>
 Purpose	:	 Select “WITCH” button<br>
 Requirements	:	1.1.1<br>
@@ -874,7 +874,7 @@ Setup	:	The similation need install.<br>
 Procedure	:	[A01] Select “Play” button from main menu.<br>[A02]Select “WITCH” button. <br>[V01]Character will be displayed .<br>
 Cleanup	:	Exit.
 
-### 9.10 GUI.RDY_BTN
+### 4.9.10 GUI.RDY_BTN
 TC ID	:	GUI.RDY_BTN<br>
 Purpose	:	Select “Ready” button.<br>
 Requirements	:	1.1.1<br>
@@ -887,7 +887,7 @@ Procedure	:	[A01] Select “PLAY” button from main menu.<br>
 [A02] Select character types.<br>[A03]Select “Ready” button.<br>
 Cleanup	:	Exit.
 
-### 9.11 GUI.MAP1_BTN
+### 4.9.11 GUI.MAP1_BTN
 TC ID	:	GUI.MAP1_BTN<br>
 Purpose	:	Select “MAP1” button.<br>
 Requirements	:	1.1.1<br>
@@ -899,7 +899,7 @@ Setup	:	The similation need install.<br>
 Procedure	:	[A01] Select “PLAY” button from main menu.<br> [A02] Select character types<br> [A03] Select “Ready” button.<br>[A04]Select “MAP 1” button. <br>[VO1]Game starts. <br>
 Cleanup	:	Exit.
 
-### 9.12 GUI.MAP2_BTN
+### 4.9.12 GUI.MAP2_BTN
 TC ID	:	GUI.MAP2_BTN<br>
 Purpose	:	Select “MAP2” button.<br>
 Requirements	:	1.1.1<br>
@@ -911,7 +911,7 @@ Setup	:	The similation need install.<br>
 Procedure	:	[A01] Select “PLAY” button from main menu.<br> [A02] Select character types<br> [A03] Select “Ready” button.<br>[A04]Select “MAP 2” button. <br>[V01]Game starts. <br>
 Cleanup	:	Exit.
 
-### 9.13 GUI.TUT_BTN
+### 4.9.13 GUI.TUT_BTN
 TC ID :	GUI.TUT_BTN<br>
 Purpose	:  Select “Tutorial” button<br>
 Requirements : 1.1.1<br>
@@ -923,7 +923,7 @@ Setup :	The similation need install.<br>
 Procedure : [A01] Select “Tutorial” button in the Main Menu<br> [V01] Players will see how to play Clash of Honor.<br>
 Cleanup	: Exit.
 
-### 9.14 GUI.EXT_BTN 
+### 4.9.14 GUI.EXT_BTN 
 TC ID :  GUI.EXT_BTN<br>
 Purpose	:  Select “Exit” button<br>
 Requirements : 1.1.1<br>
@@ -935,7 +935,7 @@ Setup : The similation need install.<br>
 Procedure : [A01]Select “Exit” button in Main Menu.<br>[V01] Game will close. <br>[A02]Select “Exit” button in Game Mode.<br>[V01] Game will close. <br>
 Cleanup	: Exit.
 
-### 9.15 GUI.MOF_BTN
+### 4.9.15 GUI.MOF_BTN
 TC ID : GUI.MOF_BTN<br>
 Purpose	: Select “Sound ON/OFF” button.<br>
 Requirements : 1.1.1<br>
@@ -947,7 +947,7 @@ Setup : The similation need install.<br>
 Procedure : [A01] Select “Sound On/OFF” button in the Main Menu.<br> [V01] Sound open/close. <br>[A02] Select “Sound On/OFF” button in the Game mode to select Pause button.<br> [V02] Sound open/close.<br>
 Cleanup	: Exit/Continue
 
-### 9.16 GUI.CR_BTN
+### 4.9.16 GUI.CR_BTN
 TC ID :	GUI.CR_BTN<br>
 Purpose : Select “Credits” button.<br>
 Requirements : 1.1.1<br>
@@ -959,7 +959,7 @@ Setup : The similation need install.<br>
 Procedure : [A01] Select “Credits” button in the Main Menu.<br> [V01] Player will see every role in the production of the game.<br>
 Cleanup : Exit.
 
-### 9.17 GUI.OPT_BTN
+### 4.9.17 GUI.OPT_BTN
 TC ID	:	GUI.OPT_BTN<br>
 Purpose	:	Select “Options” button.<br>
 Requirements	:	1.1.1<br>
@@ -971,7 +971,7 @@ Setup	:	The similation need install.<br>
 Procedure	:	[A01] Select “Options” button. <br>[V01]  Player can take a break during the match.Then continue or exit.<br>
 Cleanup	:	Exit.
 
-### 9.18 GUI.SB_BTN
+### 4.9.18 GUI.SB_BTN
 TC ID	:	GUI.SB_BTN<br>
 Purpose	:	Select “Scoreboard” button.<br>
 Requirements	:	1.1.1<br>
@@ -983,7 +983,7 @@ Setup	:	The similation need install.<br>
 Procedure	: [A01] Select “Scoreboard” button.<br> [V01]  Player can see every scores.<br>
 Cleanup	:	Exit.
 
-### 9.19 SPM.EXM.01
+### 4.9.19 SPM.EXM.01
 TC ID	:	SPM.RES_BTN<br>
 Purpose	:	 Player can continue to the game.<br>
 Requirements	:	1.1.1<br>
@@ -996,7 +996,7 @@ Procedure	: [A01] Select “Play” button from main menu.<br> [A02] Select Char
 [A04] When player stop the game,click Resume button. <br>[A05]Game continue. <br>
 Cleanup	:	Exit.
 
-### 9.20 SPM.RMM_BTN
+### 4.9.20 SPM.RMM_BTN
 TC ID	:	 SPM.RMM_BTN<br>
 Purpose	:	 Back to Main Menu<br>
 Requirements	:	1.1.1<br>
@@ -1009,7 +1009,7 @@ Procedure	: [A01] Select “Play” button from main menu.<br> [A02] Select Char
 [A04]When player stop the game,click Return Main Menu button.<br>[A05]Back to Main Menu.<br>
 Cleanup	:	Exit.
 
-### 9.21 SPM.MOVE_BTN
+### 4.9.21 SPM.MOVE_BTN
 TC ID	:	  SPM.MOVE_BTN<br>
 Purpose	:	  Characters change positions on the map for battle.<br>
 Requirements	:	1.1.1<br>
@@ -1022,7 +1022,7 @@ Procedure	: [A01] Select “Play” button from main menu.<br> [A02] Select Char
 [A04]Click onto MOVE button.<br>[A05]Character move.<br>
 Cleanup	:	Exit.
 
-### 9.22 SPM.ATTCK_BTN
+### 4.9.22 SPM.ATTCK_BTN
 TC ID	:	 SPM.ATTCK_BTN<br>
 Purpose	:	 Characters attack to opponent to win.<br>
 Requirements	:	1.1.1<br>
@@ -1035,7 +1035,7 @@ Procedure	: [A01] Select “Play” button from main menu.<br> [A02] Select Char
 [A04]Click onto ATTACK button.<br>[A05]Character attack.<br>
 Cleanup	:	Exit.
 
-### 9.23 SPM.DEF_BTN
+### 4.9.23 SPM.DEF_BTN
 TC ID	:	 SPM.DEF_BTN<br>
 Purpose	:	  Characters goes into defender mode.<br>
 Requirements	:	1.1.1<br>
@@ -1048,7 +1048,7 @@ Procedure	: [A01] Select “Play” button from main menu.<br> [A02] Select Char
 [A04]Click onto DEFENCE button.<br>[A05]Character in defender mode.<br>
 Cleanup	:	Exit.
 
-### 9.24 SPM.SB_BTN
+### 4.9.24 SPM.SB_BTN
 TC ID	:	 SPM.SB_BTN<br>
 Purpose	:	  Players see every score in the game.<br>
 Requirements	:	1.1.1<br>
