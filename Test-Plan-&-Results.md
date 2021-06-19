@@ -75,7 +75,7 @@
 * 9.22 SPM.ATTCK_BTN  
 * 9.23 SPM.DEF_BTN  
 * 9.24 SPM.SB_BTN  
-10. References
+
 ## 1. Test Plan Identifier
 Ceng408.TP.2021
 ## 2. Introduction
