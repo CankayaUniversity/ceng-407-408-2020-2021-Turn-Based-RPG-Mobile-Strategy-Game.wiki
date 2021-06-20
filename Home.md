@@ -2,6 +2,7 @@
 
 * ### [Click here to watch our official game trailer!](https://youtu.be/XmawaXsLuAU)<br>
 * ### [Click here to watch our project demo!](https://youtu.be/HwaCRCfRlGc)
+* ### [Click here to watch gameplay and game trailer!](https://www.youtube.com/watch?v=6bG_H0rAwbg)
 
 ## Advisors:
 * ## Dr. Hüseyin TEMUÇİN
