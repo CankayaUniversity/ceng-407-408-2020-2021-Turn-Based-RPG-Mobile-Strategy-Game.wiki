@@ -1129,4 +1129,4 @@ This button is made for to reach in game menu and pause the game.
 * **Resume Button**: The game continues where it left off.
 * **Sound On Button**: Sound open.
 * **Sound Off Button**: Sound close.
-* **Return to Main Menu Button**: Quit from the game.
+* **Return to Main Menu Button**: Return to Main Menu Page 
